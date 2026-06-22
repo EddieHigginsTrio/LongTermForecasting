@@ -1,0 +1,2521 @@
+year,month,city,biz,powerUsage,date
+2015,1,Jeju,Mining,402938,2015-01-01
+2015,1,Jeju,Education Services,6362566,2015-01-01
+2015,1,Jeju,International and Foreign Organizations,15710,2015-01-01
+2015,1,Jeju,Finance and Insurance,1104668,2015-01-01
+2015,1,Jeju,"Agriculture, Forestry, and Fishing",38640367,2015-01-01
+2015,1,Jeju,Wholesale and Retail Trade,14240777,2015-01-01
+2015,1,Jeju,Health and Social Welfare Services,6693936,2015-01-01
+2015,1,Jeju,,555565,2015-01-01
+2015,1,Jeju,Accommodation and Food Services,27646836,2015-01-01
+2015,1,Jeju,,6508038,2015-01-01
+2015,1,Jeju,Transportation,4409813,2015-01-01
+2015,1,Jeju,,11282646,2015-01-01
+2015,1,Jeju,"Professional, Scientific, and Technical Services",1305705,2015-01-01
+2015,1,Jeju,Manufacturing,15296331,2015-01-01
+2015,1,Jeju,,3993194,2015-01-01
+2015,1,Jeju,,3327019,2015-01-01
+2015,1,Jeju,,7040856,2015-01-01
+2015,1,Jeju,"Public Administration, Defense, and Social Security",6016539,2015-01-01
+2015,1,Jeju,Construction,141834,2015-01-01
+2015,1,Jeju,,27883625,2015-01-01
+2015,1,Jeju,,778,2015-01-01
+2015,2,Jeju,"Public Administration, Defense, and Social Security",5849125,2015-02-01
+2015,2,Jeju,Wholesale and Retail Trade,13980851,2015-02-01
+2015,2,Jeju,"Agriculture, Forestry, and Fishing",39084029,2015-02-01
+2015,2,Jeju,Mining,450942,2015-02-01
+2015,2,Jeju,International and Foreign Organizations,17362,2015-02-01
+2015,2,Jeju,Education Services,5850164,2015-02-01
+2015,2,Jeju,Health and Social Welfare Services,6508909,2015-02-01
+2015,2,Jeju,Finance and Insurance,1124951,2015-02-01
+2015,2,Jeju,,866788,2015-02-01
+2015,2,Jeju,,11021836,2015-02-01
+2015,2,Jeju,,6236459,2015-02-01
+2015,2,Jeju,Transportation,4263069,2015-02-01
+2015,2,Jeju,"Professional, Scientific, and Technical Services",1375258,2015-02-01
+2015,2,Jeju,Manufacturing,15100512,2015-02-01
+2015,2,Jeju,,3843224,2015-02-01
+2015,2,Jeju,,3111455,2015-02-01
+2015,2,Jeju,,7066525,2015-02-01
+2015,2,Jeju,Accommodation and Food Services,27162138,2015-02-01
+2015,2,Jeju,Construction,146585,2015-02-01
+2015,2,Jeju,,28014396,2015-02-01
+2015,2,Jeju,,749,2015-02-01
+2015,3,Jeju,"Public Administration, Defense, and Social Security",5428806,2015-03-01
+2015,3,Jeju,Mining,372676,2015-03-01
+2015,3,Jeju,Education Services,5902810,2015-03-01
+2015,3,Jeju,International and Foreign Organizations,13787,2015-03-01
+2015,3,Jeju,Finance and Insurance,891736,2015-03-01
+2015,3,Jeju,"Agriculture, Forestry, and Fishing",35087080,2015-03-01
+2015,3,Jeju,Wholesale and Retail Trade,12476120,2015-03-01
+2015,3,Jeju,Health and Social Welfare Services,5932520,2015-03-01
+2015,3,Jeju,,24118595,2015-03-01
+2015,3,Jeju,Accommodation and Food Services,24248256,2015-03-01
+2015,3,Jeju,,5816292,2015-03-01
+2015,3,Jeju,,6071718,2015-03-01
+2015,3,Jeju,,10297649,2015-03-01
+2015,3,Jeju,"Professional, Scientific, and Technical Services",1135389,2015-03-01
+2015,3,Jeju,Manufacturing,14292514,2015-03-01
+2015,3,Jeju,,3200552,2015-03-01
+2015,3,Jeju,,2953677,2015-03-01
+2015,3,Jeju,Construction,119741,2015-03-01
+2015,3,Jeju,,432237,2015-03-01
+2015,3,Jeju,Transportation,4025360,2015-03-01
+2015,3,Jeju,,650,2015-03-01
+2015,4,Jeju,Health and Social Welfare Services,5348220,2015-04-01
+2015,4,Jeju,Mining,424423,2015-04-01
+2015,4,Jeju,Education Services,5784019,2015-04-01
+2015,4,Jeju,International and Foreign Organizations,10976,2015-04-01
+2015,4,Jeju,Finance and Insurance,960045,2015-04-01
+2015,4,Jeju,"Agriculture, Forestry, and Fishing",36922230,2015-04-01
+2015,4,Jeju,Wholesale and Retail Trade,13106552,2015-04-01
+2015,4,Jeju,,399656,2015-04-01
+2015,4,Jeju,"Public Administration, Defense, and Social Security",5322727,2015-04-01
+2015,4,Jeju,,5317487,2015-04-01
+2015,4,Jeju,Transportation,4192700,2015-04-01
+2015,4,Jeju,,11168380,2015-04-01
+2015,4,Jeju,"Professional, Scientific, and Technical Services",1128741,2015-04-01
+2015,4,Jeju,Manufacturing,15085414,2015-04-01
+2015,4,Jeju,,3734778,2015-04-01
+2015,4,Jeju,,3119378,2015-04-01
+2015,4,Jeju,,6089467,2015-04-01
+2015,4,Jeju,Accommodation and Food Services,23742058,2015-04-01
+2015,4,Jeju,Construction,115451,2015-04-01
+2015,4,Jeju,,23635797,2015-04-01
+2015,4,Jeju,,678,2015-04-01
+2015,5,Jeju,Health and Social Welfare Services,4508602,2015-05-01
+2015,5,Jeju,Wholesale and Retail Trade,12972481,2015-05-01
+2015,5,Jeju,"Agriculture, Forestry, and Fishing",34515712,2015-05-01
+2015,5,Jeju,Finance and Insurance,847443,2015-05-01
+2015,5,Jeju,Education Services,4614761,2015-05-01
+2015,5,Jeju,Mining,361288,2015-05-01
+2015,5,Jeju,,21547472,2015-05-01
+2015,5,Jeju,International and Foreign Organizations,6083,2015-05-01
+2015,5,Jeju,,409893,2015-05-01
+2015,5,Jeju,,10396145,2015-05-01
+2015,5,Jeju,,5313152,2015-05-01
+2015,5,Jeju,Transportation,4164623,2015-05-01
+2015,5,Jeju,"Public Administration, Defense, and Social Security",4939403,2015-05-01
+2015,5,Jeju,"Professional, Scientific, and Technical Services",980879,2015-05-01
+2015,5,Jeju,Manufacturing,14651876,2015-05-01
+2015,5,Jeju,,3685596,2015-05-01
+2015,5,Jeju,,3200905,2015-05-01
+2015,5,Jeju,,5316325,2015-05-01
+2015,5,Jeju,Accommodation and Food Services,21699976,2015-05-01
+2015,5,Jeju,Construction,94981,2015-05-01
+2015,5,Jeju,,618,2015-05-01
+2015,6,Jeju,Health and Social Welfare Services,4406601,2015-06-01
+2015,6,Jeju,"Public Administration, Defense, and Social Security",4916903,2015-06-01
+2015,6,Jeju,Mining,409966,2015-06-01
+2015,6,Jeju,Education Services,4730520,2015-06-01
+2015,6,Jeju,International and Foreign Organizations,5946,2015-06-01
+2015,6,Jeju,Finance and Insurance,925274,2015-06-01
+2015,6,Jeju,"Agriculture, Forestry, and Fishing",34222089,2015-06-01
+2015,6,Jeju,Wholesale and Retail Trade,13979891,2015-06-01
+2015,6,Jeju,,22382352,2015-06-01
+2015,6,Jeju,,3212984,2015-06-01
+2015,6,Jeju,Accommodation and Food Services,21466836,2015-06-01
+2015,6,Jeju,,5395381,2015-06-01
+2015,6,Jeju,Transportation,4267233,2015-06-01
+2015,6,Jeju,,10544981,2015-06-01
+2015,6,Jeju,"Professional, Scientific, and Technical Services",1037361,2015-06-01
+2015,6,Jeju,Manufacturing,15470592,2015-06-01
+2015,6,Jeju,,3892672,2015-06-01
+2015,6,Jeju,Construction,88792,2015-06-01
+2015,6,Jeju,,381147,2015-06-01
+2015,6,Jeju,,5024042,2015-06-01
+2015,6,Jeju,,605,2015-06-01
+2015,7,Jeju,Wholesale and Retail Trade,14934215,2015-07-01
+2015,7,Jeju,"Agriculture, Forestry, and Fishing",33328846,2015-07-01
+2015,7,Jeju,Mining,390514,2015-07-01
+2015,7,Jeju,International and Foreign Organizations,6776,2015-07-01
+2015,7,Jeju,Education Services,5373409,2015-07-01
+2015,7,Jeju,Health and Social Welfare Services,5060811,2015-07-01
+2015,7,Jeju,Finance and Insurance,1033528,2015-07-01
+2015,7,Jeju,,24176025,2015-07-01
+2015,7,Jeju,,11593714,2015-07-01
+2015,7,Jeju,Accommodation and Food Services,22670392,2015-07-01
+2015,7,Jeju,,6112288,2015-07-01
+2015,7,Jeju,Transportation,4911492,2015-07-01
+2015,7,Jeju,"Professional, Scientific, and Technical Services",1121001,2015-07-01
+2015,7,Jeju,Manufacturing,15822928,2015-07-01
+2015,7,Jeju,,4094516,2015-07-01
+2015,7,Jeju,,3354902,2015-07-01
+2015,7,Jeju,"Public Administration, Defense, and Social Security",5346316,2015-07-01
+2015,7,Jeju,,403825,2015-07-01
+2015,7,Jeju,,4713798,2015-07-01
+2015,7,Jeju,Construction,93242,2015-07-01
+2015,7,Jeju,,612,2015-07-01
+2015,8,Jeju,,31229187,2015-08-01
+2015,8,Jeju,Mining,394058,2015-08-01
+2015,8,Jeju,Education Services,5470798,2015-08-01
+2015,8,Jeju,International and Foreign Organizations,9821,2015-08-01
+2015,8,Jeju,Finance and Insurance,1305128,2015-08-01
+2015,8,Jeju,"Agriculture, Forestry, and Fishing",38450719,2015-08-01
+2015,8,Jeju,Wholesale and Retail Trade,18387290,2015-08-01
+2015,8,Jeju,Health and Social Welfare Services,5899889,2015-08-01
+2015,8,Jeju,,430035,2015-08-01
+2015,8,Jeju,"Public Administration, Defense, and Social Security",5995508,2015-08-01
+2015,8,Jeju,,7981473,2015-08-01
+2015,8,Jeju,Transportation,5286930,2015-08-01
+2015,8,Jeju,,11855761,2015-08-01
+2015,8,Jeju,"Professional, Scientific, and Technical Services",1378690,2015-08-01
+2015,8,Jeju,Manufacturing,16160224,2015-08-01
+2015,8,Jeju,,4431832,2015-08-01
+2015,8,Jeju,,3279130,2015-08-01
+2015,8,Jeju,,5130257,2015-08-01
+2015,8,Jeju,Accommodation and Food Services,30168572,2015-08-01
+2015,8,Jeju,Construction,119773,2015-08-01
+2015,8,Jeju,,646,2015-08-01
+2015,9,Jeju,Wholesale and Retail Trade,16059549,2015-09-01
+2015,9,Jeju,"Agriculture, Forestry, and Fishing",37155921,2015-09-01
+2015,9,Jeju,Mining,466046,2015-09-01
+2015,9,Jeju,International and Foreign Organizations,8135,2015-09-01
+2015,9,Jeju,Education Services,5545897,2015-09-01
+2015,9,Jeju,Health and Social Welfare Services,4853377,2015-09-01
+2015,9,Jeju,Finance and Insurance,1182609,2015-09-01
+2015,9,Jeju,,26856308,2015-09-01
+2015,9,Jeju,,11593029,2015-09-01
+2015,9,Jeju,Accommodation and Food Services,25349469,2015-09-01
+2015,9,Jeju,,6104495,2015-09-01
+2015,9,Jeju,Transportation,4800761,2015-09-01
+2015,9,Jeju,"Professional, Scientific, and Technical Services",1299822,2015-09-01
+2015,9,Jeju,Manufacturing,15466195,2015-09-01
+2015,9,Jeju,,4137805,2015-09-01
+2015,9,Jeju,,2957091,2015-09-01
+2015,9,Jeju,"Public Administration, Defense, and Social Security",5394076,2015-09-01
+2015,9,Jeju,,387042,2015-09-01
+2015,9,Jeju,Construction,106096,2015-09-01
+2015,9,Jeju,,4908081,2015-09-01
+2015,9,Jeju,,626,2015-09-01
+2015,10,Jeju,Wholesale and Retail Trade,13734575,2015-10-01
+2015,10,Jeju,"Agriculture, Forestry, and Fishing",34484940,2015-10-01
+2015,10,Jeju,Finance and Insurance,935452,2015-10-01
+2015,10,Jeju,"Public Administration, Defense, and Social Security",4939751,2015-10-01
+2015,10,Jeju,Education Services,4633224,2015-10-01
+2015,10,Jeju,Mining,411559,2015-10-01
+2015,10,Jeju,Health and Social Welfare Services,4152265,2015-10-01
+2015,10,Jeju,International and Foreign Organizations,7799,2015-10-01
+2015,10,Jeju,,22603368,2015-10-01
+2015,10,Jeju,Transportation,4344020,2015-10-01
+2015,10,Jeju,Accommodation and Food Services,21966230,2015-10-01
+2015,10,Jeju,,5680529,2015-10-01
+2015,10,Jeju,,11212951,2015-10-01
+2015,10,Jeju,"Professional, Scientific, and Technical Services",1033672,2015-10-01
+2015,10,Jeju,Manufacturing,14801722,2015-10-01
+2015,10,Jeju,,3886697,2015-10-01
+2015,10,Jeju,,3015940,2015-10-01
+2015,10,Jeju,Construction,87632,2015-10-01
+2015,10,Jeju,,376712,2015-10-01
+2015,10,Jeju,,4757243,2015-10-01
+2015,10,Jeju,,630,2015-10-01
+2015,11,Jeju,Health and Social Welfare Services,4461090,2015-11-01
+2015,11,Jeju,Mining,409361,2015-11-01
+2015,11,Jeju,Education Services,4992613,2015-11-01
+2015,11,Jeju,International and Foreign Organizations,7438,2015-11-01
+2015,11,Jeju,Finance and Insurance,896121,2015-11-01
+2015,11,Jeju,"Agriculture, Forestry, and Fishing",35930262,2015-11-01
+2015,11,Jeju,Wholesale and Retail Trade,13174950,2015-11-01
+2015,11,Jeju,,22951242,2015-11-01
+2015,11,Jeju,"Public Administration, Defense, and Social Security",4992432,2015-11-01
+2015,11,Jeju,Accommodation and Food Services,22665463,2015-11-01
+2015,11,Jeju,,5193202,2015-11-01
+2015,11,Jeju,Transportation,4215345,2015-11-01
+2015,11,Jeju,,11375809,2015-11-01
+2015,11,Jeju,"Professional, Scientific, and Technical Services",1100582,2015-11-01
+2015,11,Jeju,Manufacturing,16075276,2015-11-01
+2015,11,Jeju,,3826737,2015-11-01
+2015,11,Jeju,,3271382,2015-11-01
+2015,11,Jeju,,494133,2015-11-01
+2015,11,Jeju,Construction,98445,2015-11-01
+2015,11,Jeju,,5326312,2015-11-01
+2015,11,Jeju,,637,2015-11-01
+2015,12,Jeju,Health and Social Welfare Services,5617315,2015-12-01
+2015,12,Jeju,Wholesale and Retail Trade,12943125,2015-12-01
+2015,12,Jeju,"Agriculture, Forestry, and Fishing",35686898,2015-12-01
+2015,12,Jeju,Mining,417353,2015-12-01
+2015,12,Jeju,Education Services,6194999,2015-12-01
+2015,12,Jeju,,25736803,2015-12-01
+2015,12,Jeju,International and Foreign Organizations,13212,2015-12-01
+2015,12,Jeju,,658271,2015-12-01
+2015,12,Jeju,,11137968,2015-12-01
+2015,12,Jeju,,5674369,2015-12-01
+2015,12,Jeju,Transportation,4423119,2015-12-01
+2015,12,Jeju,"Public Administration, Defense, and Social Security",5588407,2015-12-01
+2015,12,Jeju,"Professional, Scientific, and Technical Services",1320782,2015-12-01
+2015,12,Jeju,Manufacturing,15506579,2015-12-01
+2015,12,Jeju,,3827778,2015-12-01
+2015,12,Jeju,,3390082,2015-12-01
+2015,12,Jeju,,5934563,2015-12-01
+2015,12,Jeju,Accommodation and Food Services,25044865,2015-12-01
+2015,12,Jeju,Construction,118786,2015-12-01
+2015,12,Jeju,Finance and Insurance,953012,2015-12-01
+2015,12,Jeju,,693,2015-12-01
+2016,1,Jeju,Wholesale and Retail Trade,13727571,2016-01-01
+2016,1,Jeju,"Agriculture, Forestry, and Fishing",38371105,2016-01-01
+2016,1,Jeju,Finance and Insurance,1086305,2016-01-01
+2016,1,Jeju,"Public Administration, Defense, and Social Security",6217117,2016-01-01
+2016,1,Jeju,Education Services,6115149,2016-01-01
+2016,1,Jeju,Mining,421889,2016-01-01
+2016,1,Jeju,Health and Social Welfare Services,6488134,2016-01-01
+2016,1,Jeju,International and Foreign Organizations,16504,2016-01-01
+2016,1,Jeju,,29747892,2016-01-01
+2016,1,Jeju,Transportation,4675079,2016-01-01
+2016,1,Jeju,Accommodation and Food Services,29689723,2016-01-01
+2016,1,Jeju,,6152021,2016-01-01
+2016,1,Jeju,,11625190,2016-01-01
+2016,1,Jeju,"Professional, Scientific, and Technical Services",1589500,2016-01-01
+2016,1,Jeju,Manufacturing,15715560,2016-01-01
+2016,1,Jeju,,3960582,2016-01-01
+2016,1,Jeju,,3232377,2016-01-01
+2016,1,Jeju,Construction,133913,2016-01-01
+2016,1,Jeju,,870276,2016-01-01
+2016,1,Jeju,,6768609,2016-01-01
+2016,1,Jeju,,748,2016-01-01
+2016,2,Jeju,Wholesale and Retail Trade,13862146,2016-02-01
+2016,2,Jeju,"Agriculture, Forestry, and Fishing",39595554,2016-02-01
+2016,2,Jeju,Finance and Insurance,1154498,2016-02-01
+2016,2,Jeju,"Public Administration, Defense, and Social Security",6437422,2016-02-01
+2016,2,Jeju,Education Services,5997067,2016-02-01
+2016,2,Jeju,Mining,336126,2016-02-01
+2016,2,Jeju,Health and Social Welfare Services,6780234,2016-02-01
+2016,2,Jeju,International and Foreign Organizations,19978,2016-02-01
+2016,2,Jeju,,31554225,2016-02-01
+2016,2,Jeju,Transportation,4400025,2016-02-01
+2016,2,Jeju,Accommodation and Food Services,30536015,2016-02-01
+2016,2,Jeju,,6269653,2016-02-01
+2016,2,Jeju,,11736749,2016-02-01
+2016,2,Jeju,"Professional, Scientific, and Technical Services",1555919,2016-02-01
+2016,2,Jeju,Manufacturing,13728366,2016-02-01
+2016,2,Jeju,,3838106,2016-02-01
+2016,2,Jeju,Construction,138436,2016-02-01
+2016,2,Jeju,,7014996,2016-02-01
+2016,2,Jeju,,701439,2016-02-01
+2016,2,Jeju,,3229206,2016-02-01
+2016,2,Jeju,,729,2016-02-01
+2016,3,Jeju,Health and Social Welfare Services,5991003,2016-03-01
+2016,3,Jeju,Mining,407749,2016-03-01
+2016,3,Jeju,Education Services,5869465,2016-03-01
+2016,3,Jeju,International and Foreign Organizations,16453,2016-03-01
+2016,3,Jeju,Finance and Insurance,1009299,2016-03-01
+2016,3,Jeju,"Agriculture, Forestry, and Fishing",37047507,2016-03-01
+2016,3,Jeju,Wholesale and Retail Trade,12677326,2016-03-01
+2016,3,Jeju,,465858,2016-03-01
+2016,3,Jeju,"Public Administration, Defense, and Social Security",5937999,2016-03-01
+2016,3,Jeju,,5894129,2016-03-01
+2016,3,Jeju,Transportation,4146058,2016-03-01
+2016,3,Jeju,,10861073,2016-03-01
+2016,3,Jeju,"Professional, Scientific, and Technical Services",1377077,2016-03-01
+2016,3,Jeju,Manufacturing,15138118,2016-03-01
+2016,3,Jeju,,3731865,2016-03-01
+2016,3,Jeju,,3052525,2016-03-01
+2016,3,Jeju,,6186232,2016-03-01
+2016,3,Jeju,Accommodation and Food Services,26799077,2016-03-01
+2016,3,Jeju,Construction,119215,2016-03-01
+2016,3,Jeju,,27480361,2016-03-01
+2016,3,Jeju,,637,2016-03-01
+2016,4,Jeju,Wholesale and Retail Trade,12912798,2016-04-01
+2016,4,Jeju,"Agriculture, Forestry, and Fishing",37747515,2016-04-01
+2016,4,Jeju,Mining,410949,2016-04-01
+2016,4,Jeju,International and Foreign Organizations,12220,2016-04-01
+2016,4,Jeju,Education Services,5500108,2016-04-01
+2016,4,Jeju,Health and Social Welfare Services,5194240,2016-04-01
+2016,4,Jeju,Finance and Insurance,936700,2016-04-01
+2016,4,Jeju,,25861320,2016-04-01
+2016,4,Jeju,,11422870,2016-04-01
+2016,4,Jeju,Accommodation and Food Services,25174295,2016-04-01
+2016,4,Jeju,,5185459,2016-04-01
+2016,4,Jeju,Transportation,4178446,2016-04-01
+2016,4,Jeju,"Professional, Scientific, and Technical Services",1262323,2016-04-01
+2016,4,Jeju,Manufacturing,15203976,2016-04-01
+2016,4,Jeju,,3773623,2016-04-01
+2016,4,Jeju,,3420976,2016-04-01
+2016,4,Jeju,"Public Administration, Defense, and Social Security",5475614,2016-04-01
+2016,4,Jeju,,484121,2016-04-01
+2016,4,Jeju,Construction,110311,2016-04-01
+2016,4,Jeju,,5859654,2016-04-01
+2016,4,Jeju,,660,2016-04-01
+2016,5,Jeju,Wholesale and Retail Trade,12756374,2016-05-01
+2016,5,Jeju,"Agriculture, Forestry, and Fishing",34676114,2016-05-01
+2016,5,Jeju,Finance and Insurance,833809,2016-05-01
+2016,5,Jeju,"Public Administration, Defense, and Social Security",5058621,2016-05-01
+2016,5,Jeju,Education Services,4473690,2016-05-01
+2016,5,Jeju,Mining,428042,2016-05-01
+2016,5,Jeju,Health and Social Welfare Services,4472527,2016-05-01
+2016,5,Jeju,International and Foreign Organizations,7952,2016-05-01
+2016,5,Jeju,,23672068,2016-05-01
+2016,5,Jeju,Transportation,4222209,2016-05-01
+2016,5,Jeju,Accommodation and Food Services,22903965,2016-05-01
+2016,5,Jeju,,5083660,2016-05-01
+2016,5,Jeju,,11888673,2016-05-01
+2016,5,Jeju,"Professional, Scientific, and Technical Services",1113838,2016-05-01
+2016,5,Jeju,Manufacturing,15109310,2016-05-01
+2016,5,Jeju,,3743749,2016-05-01
+2016,5,Jeju,,3494713,2016-05-01
+2016,5,Jeju,Construction,91528,2016-05-01
+2016,5,Jeju,,463179,2016-05-01
+2016,5,Jeju,,5058200,2016-05-01
+2016,5,Jeju,,620,2016-05-01
+2016,6,Jeju,Health and Social Welfare Services,4451990,2016-06-01
+2016,6,Jeju,Mining,477519,2016-06-01
+2016,6,Jeju,Education Services,4885690,2016-06-01
+2016,6,Jeju,International and Foreign Organizations,7661,2016-06-01
+2016,6,Jeju,Finance and Insurance,936035,2016-06-01
+2016,6,Jeju,"Agriculture, Forestry, and Fishing",35320269,2016-06-01
+2016,6,Jeju,Wholesale and Retail Trade,13899289,2016-06-01
+2016,6,Jeju,,25530452,2016-06-01
+2016,6,Jeju,"Public Administration, Defense, and Social Security",5231199,2016-06-01
+2016,6,Jeju,Accommodation and Food Services,23987257,2016-06-01
+2016,6,Jeju,,5443040,2016-06-01
+2016,6,Jeju,Transportation,4770616,2016-06-01
+2016,6,Jeju,,11216771,2016-06-01
+2016,6,Jeju,"Professional, Scientific, and Technical Services",1196008,2016-06-01
+2016,6,Jeju,Manufacturing,16081236,2016-06-01
+2016,6,Jeju,,3895758,2016-06-01
+2016,6,Jeju,,3440234,2016-06-01
+2016,6,Jeju,,407908,2016-06-01
+2016,6,Jeju,Construction,91892,2016-06-01
+2016,6,Jeju,,4999335,2016-06-01
+2016,6,Jeju,,560,2016-06-01
+2016,7,Jeju,Health and Social Welfare Services,5558094,2016-07-01
+2016,7,Jeju,Wholesale and Retail Trade,16092054,2016-07-01
+2016,7,Jeju,"Agriculture, Forestry, and Fishing",35551054,2016-07-01
+2016,7,Jeju,Mining,422732,2016-07-01
+2016,7,Jeju,Education Services,6342792,2016-07-01
+2016,7,Jeju,,30502690,2016-07-01
+2016,7,Jeju,International and Foreign Organizations,8894,2016-07-01
+2016,7,Jeju,,390632,2016-07-01
+2016,7,Jeju,,11746447,2016-07-01
+2016,7,Jeju,,7232618,2016-07-01
+2016,7,Jeju,Transportation,5727110,2016-07-01
+2016,7,Jeju,"Public Administration, Defense, and Social Security",5829710,2016-07-01
+2016,7,Jeju,"Professional, Scientific, and Technical Services",1419518,2016-07-01
+2016,7,Jeju,Manufacturing,16746953,2016-07-01
+2016,7,Jeju,,4169572,2016-07-01
+2016,7,Jeju,,3441208,2016-07-01
+2016,7,Jeju,,4983478,2016-07-01
+2016,7,Jeju,Accommodation and Food Services,29041483,2016-07-01
+2016,7,Jeju,Construction,101137,2016-07-01
+2016,7,Jeju,Finance and Insurance,1086758,2016-07-01
+2016,7,Jeju,,574,2016-07-01
+2016,8,Jeju,Wholesale and Retail Trade,19570181,2016-08-01
+2016,8,Jeju,"Agriculture, Forestry, and Fishing",40601426,2016-08-01
+2016,8,Jeju,Finance and Insurance,1328281,2016-08-01
+2016,8,Jeju,"Public Administration, Defense, and Social Security",6474397,2016-08-01
+2016,8,Jeju,Education Services,6399335,2016-08-01
+2016,8,Jeju,Mining,481292,2016-08-01
+2016,8,Jeju,Health and Social Welfare Services,6346764,2016-08-01
+2016,8,Jeju,International and Foreign Organizations,11357,2016-08-01
+2016,8,Jeju,,38669653,2016-08-01
+2016,8,Jeju,Transportation,6200303,2016-08-01
+2016,8,Jeju,Accommodation and Food Services,35805649,2016-08-01
+2016,8,Jeju,,8960723,2016-08-01
+2016,8,Jeju,,12781107,2016-08-01
+2016,8,Jeju,"Professional, Scientific, and Technical Services",1822175,2016-08-01
+2016,8,Jeju,Manufacturing,18382695,2016-08-01
+2016,8,Jeju,,4539246,2016-08-01
+2016,8,Jeju,,3480145,2016-08-01
+2016,8,Jeju,Construction,131310,2016-08-01
+2016,8,Jeju,,440270,2016-08-01
+2016,8,Jeju,,5444086,2016-08-01
+2016,8,Jeju,,780,2016-08-01
+2016,9,Jeju,Wholesale and Retail Trade,17501834,2016-09-01
+2016,9,Jeju,"Agriculture, Forestry, and Fishing",39799350,2016-09-01
+2016,9,Jeju,Finance and Insurance,1194032,2016-09-01
+2016,9,Jeju,"Public Administration, Defense, and Social Security",5978915,2016-09-01
+2016,9,Jeju,Education Services,6267437,2016-09-01
+2016,9,Jeju,Mining,431356,2016-09-01
+2016,9,Jeju,Health and Social Welfare Services,5199899,2016-09-01
+2016,9,Jeju,International and Foreign Organizations,9568,2016-09-01
+2016,9,Jeju,,33154496,2016-09-01
+2016,9,Jeju,Transportation,5443233,2016-09-01
+2016,9,Jeju,Accommodation and Food Services,29057494,2016-09-01
+2016,9,Jeju,,6702673,2016-09-01
+2016,9,Jeju,,12670978,2016-09-01
+2016,9,Jeju,"Professional, Scientific, and Technical Services",1592002,2016-09-01
+2016,9,Jeju,Manufacturing,17041946,2016-09-01
+2016,9,Jeju,,4265405,2016-09-01
+2016,9,Jeju,Construction,114073,2016-09-01
+2016,9,Jeju,,5134759,2016-09-01
+2016,9,Jeju,,312459,2016-09-01
+2016,9,Jeju,,3072462,2016-09-01
+2016,9,Jeju,,581,2016-09-01
+2016,10,Jeju,Health and Social Welfare Services,4320580,2016-10-01
+2016,10,Jeju,Mining,413747,2016-10-01
+2016,10,Jeju,Education Services,4943831,2016-10-01
+2016,10,Jeju,International and Foreign Organizations,6191,2016-10-01
+2016,10,Jeju,Finance and Insurance,916100,2016-10-01
+2016,10,Jeju,"Agriculture, Forestry, and Fishing",34728736,2016-10-01
+2016,10,Jeju,Wholesale and Retail Trade,14243162,2016-10-01
+2016,10,Jeju,,26471667,2016-10-01
+2016,10,Jeju,"Public Administration, Defense, and Social Security",5195939,2016-10-01
+2016,10,Jeju,Accommodation and Food Services,23796857,2016-10-01
+2016,10,Jeju,,5492011,2016-10-01
+2016,10,Jeju,Transportation,4752113,2016-10-01
+2016,10,Jeju,,11716392,2016-10-01
+2016,10,Jeju,"Professional, Scientific, and Technical Services",1328150,2016-10-01
+2016,10,Jeju,Manufacturing,15786651,2016-10-01
+2016,10,Jeju,,3917370,2016-10-01
+2016,10,Jeju,,3240959,2016-10-01
+2016,10,Jeju,,267353,2016-10-01
+2016,10,Jeju,Construction,92132,2016-10-01
+2016,10,Jeju,,4817389,2016-10-01
+2016,10,Jeju,,562,2016-10-01
+2016,11,Jeju,,26752991,2016-11-01
+2016,11,Jeju,Mining,425076,2016-11-01
+2016,11,Jeju,Education Services,5429704,2016-11-01
+2016,11,Jeju,Finance and Insurance,876144,2016-11-01
+2016,11,Jeju,"Agriculture, Forestry, and Fishing",35499621,2016-11-01
+2016,11,Jeju,Wholesale and Retail Trade,13189479,2016-11-01
+2016,11,Jeju,Health and Social Welfare Services,4573440,2016-11-01
+2016,11,Jeju,,460407,2016-11-01
+2016,11,Jeju,"Professional, Scientific, and Technical Services",1457396,2016-11-01
+2016,11,Jeju,,5302325,2016-11-01
+2016,11,Jeju,Transportation,4286851,2016-11-01
+2016,11,Jeju,,12010047,2016-11-01
+2016,11,Jeju,"Public Administration, Defense, and Social Security",5152798,2016-11-01
+2016,11,Jeju,Manufacturing,16606069,2016-11-01
+2016,11,Jeju,,3833665,2016-11-01
+2016,11,Jeju,,3530720,2016-11-01
+2016,11,Jeju,,5357797,2016-11-01
+2016,11,Jeju,Accommodation and Food Services,23851749,2016-11-01
+2016,11,Jeju,Construction,120832,2016-11-01
+2016,11,Jeju,International and Foreign Organizations,10224,2016-11-01
+2016,11,Jeju,,397,2016-11-01
+2016,12,Jeju,Mining,494059,2016-12-01
+2016,12,Jeju,Health and Social Welfare Services,5629411,2016-12-01
+2016,12,Jeju,Education Services,6292132,2016-12-01
+2016,12,Jeju,International and Foreign Organizations,15384,2016-12-01
+2016,12,Jeju,,5954331,2016-12-01
+2016,12,Jeju,"Agriculture, Forestry, and Fishing",36492698,2016-12-01
+2016,12,Jeju,Wholesale and Retail Trade,13073719,2016-12-01
+2016,12,Jeju,,29626605,2016-12-01
+2016,12,Jeju,,12206376,2016-12-01
+2016,12,Jeju,Accommodation and Food Services,26297643,2016-12-01
+2016,12,Jeju,,5851320,2016-12-01
+2016,12,Jeju,Transportation,4500264,2016-12-01
+2016,12,Jeju,"Professional, Scientific, and Technical Services",1776395,2016-12-01
+2016,12,Jeju,Manufacturing,17666883,2016-12-01
+2016,12,Jeju,,3820211,2016-12-01
+2016,12,Jeju,,3510002,2016-12-01
+2016,12,Jeju,"Public Administration, Defense, and Social Security",5668630,2016-12-01
+2016,12,Jeju,,657300,2016-12-01
+2016,12,Jeju,Construction,141375,2016-12-01
+2016,12,Jeju,Finance and Insurance,935792,2016-12-01
+2016,12,Jeju,,420,2016-12-01
+2017,1,Jeju,Health and Social Welfare Services,6354415,2017-01-01
+2017,1,Jeju,Wholesale and Retail Trade,14082481,2017-01-01
+2017,1,Jeju,"Agriculture, Forestry, and Fishing",39360198,2017-01-01
+2017,1,Jeju,Mining,474560,2017-01-01
+2017,1,Jeju,Education Services,6110308,2017-01-01
+2017,1,Jeju,,33869785,2017-01-01
+2017,1,Jeju,International and Foreign Organizations,18710,2017-01-01
+2017,1,Jeju,,683315,2017-01-01
+2017,1,Jeju,,12646476,2017-01-01
+2017,1,Jeju,,6303968,2017-01-01
+2017,1,Jeju,Transportation,4756771,2017-01-01
+2017,1,Jeju,"Public Administration, Defense, and Social Security",6225791,2017-01-01
+2017,1,Jeju,"Professional, Scientific, and Technical Services",2048497,2017-01-01
+2017,1,Jeju,Manufacturing,17230630,2017-01-01
+2017,1,Jeju,,3909925,2017-01-01
+2017,1,Jeju,,3674978,2017-01-01
+2017,1,Jeju,,6670283,2017-01-01
+2017,1,Jeju,Accommodation and Food Services,29862573,2017-01-01
+2017,1,Jeju,Construction,152196,2017-01-01
+2017,1,Jeju,Finance and Insurance,1062111,2017-01-01
+2017,1,Jeju,,514,2017-01-01
+2017,2,Jeju,Wholesale and Retail Trade,14242733,2017-02-01
+2017,2,Jeju,"Agriculture, Forestry, and Fishing",41045749,2017-02-01
+2017,2,Jeju,Finance and Insurance,1147567,2017-02-01
+2017,2,Jeju,"Public Administration, Defense, and Social Security",6534648,2017-02-01
+2017,2,Jeju,Education Services,6205609,2017-02-01
+2017,2,Jeju,Mining,366849,2017-02-01
+2017,2,Jeju,Health and Social Welfare Services,6624041,2017-02-01
+2017,2,Jeju,International and Foreign Organizations,19895,2017-02-01
+2017,2,Jeju,,35924738,2017-02-01
+2017,2,Jeju,Transportation,4402546,2017-02-01
+2017,2,Jeju,Accommodation and Food Services,30519960,2017-02-01
+2017,2,Jeju,,6370138,2017-02-01
+2017,2,Jeju,,12505334,2017-02-01
+2017,2,Jeju,"Professional, Scientific, and Technical Services",2078288,2017-02-01
+2017,2,Jeju,Manufacturing,15638944,2017-02-01
+2017,2,Jeju,,3851779,2017-02-01
+2017,2,Jeju,,3505317,2017-02-01
+2017,2,Jeju,Construction,153891,2017-02-01
+2017,2,Jeju,,733586,2017-02-01
+2017,2,Jeju,,6990927,2017-02-01
+2017,2,Jeju,,553,2017-02-01
+2017,3,Jeju,Health and Social Welfare Services,5883495,2017-03-01
+2017,3,Jeju,Wholesale and Retail Trade,12697561,2017-03-01
+2017,3,Jeju,"Agriculture, Forestry, and Fishing",36791977,2017-03-01
+2017,3,Jeju,Mining,416505,2017-03-01
+2017,3,Jeju,Education Services,6229761,2017-03-01
+2017,3,Jeju,,30955521,2017-03-01
+2017,3,Jeju,International and Foreign Organizations,16261,2017-03-01
+2017,3,Jeju,,639167,2017-03-01
+2017,3,Jeju,,11537629,2017-03-01
+2017,3,Jeju,,6076885,2017-03-01
+2017,3,Jeju,Transportation,4246321,2017-03-01
+2017,3,Jeju,"Public Administration, Defense, and Social Security",5956309,2017-03-01
+2017,3,Jeju,"Professional, Scientific, and Technical Services",1855413,2017-03-01
+2017,3,Jeju,Manufacturing,16225878,2017-03-01
+2017,3,Jeju,,3625165,2017-03-01
+2017,3,Jeju,,3375088,2017-03-01
+2017,3,Jeju,,6064811,2017-03-01
+2017,3,Jeju,Accommodation and Food Services,26452190,2017-03-01
+2017,3,Jeju,,439,2017-03-01
+2017,3,Jeju,Finance and Insurance,964847,2017-03-01
+2017,3,Jeju,Construction,129460,2017-03-01
+2017,4,Jeju,Health and Social Welfare Services,5402314,2017-04-01
+2017,4,Jeju,"Public Administration, Defense, and Social Security",5751985,2017-04-01
+2017,4,Jeju,Mining,434414,2017-04-01
+2017,4,Jeju,Education Services,5997841,2017-04-01
+2017,4,Jeju,International and Foreign Organizations,12881,2017-04-01
+2017,4,Jeju,Finance and Insurance,935763,2017-04-01
+2017,4,Jeju,"Agriculture, Forestry, and Fishing",38740036,2017-04-01
+2017,4,Jeju,Wholesale and Retail Trade,13453583,2017-04-01
+2017,4,Jeju,,30325601,2017-04-01
+2017,4,Jeju,Construction,139412,2017-04-01
+2017,4,Jeju,Accommodation and Food Services,25362329,2017-04-01
+2017,4,Jeju,,5618968,2017-04-01
+2017,4,Jeju,Transportation,4321093,2017-04-01
+2017,4,Jeju,,12445362,2017-04-01
+2017,4,Jeju,"Professional, Scientific, and Technical Services",1707448,2017-04-01
+2017,4,Jeju,Manufacturing,16353490,2017-04-01
+2017,4,Jeju,,3743154,2017-04-01
+2017,4,Jeju,,3542703,2017-04-01
+2017,4,Jeju,,613951,2017-04-01
+2017,4,Jeju,,6076403,2017-04-01
+2017,4,Jeju,,444,2017-04-01
+2017,5,Jeju,Wholesale and Retail Trade,13333316,2017-05-01
+2017,5,Jeju,"Agriculture, Forestry, and Fishing",35515614,2017-05-01
+2017,5,Jeju,Finance and Insurance,783560,2017-05-01
+2017,5,Jeju,"Public Administration, Defense, and Social Security",5129285,2017-05-01
+2017,5,Jeju,Education Services,4563734,2017-05-01
+2017,5,Jeju,Mining,455067,2017-05-01
+2017,5,Jeju,Health and Social Welfare Services,4460779,2017-05-01
+2017,5,Jeju,International and Foreign Organizations,6705,2017-05-01
+2017,5,Jeju,,26951643,2017-05-01
+2017,5,Jeju,Transportation,4526615,2017-05-01
+2017,5,Jeju,Accommodation and Food Services,22754109,2017-05-01
+2017,5,Jeju,,5884373,2017-05-01
+2017,5,Jeju,,12088055,2017-05-01
+2017,5,Jeju,"Professional, Scientific, and Technical Services",1416619,2017-05-01
+2017,5,Jeju,Manufacturing,15772900,2017-05-01
+2017,5,Jeju,,3726528,2017-05-01
+2017,5,Jeju,Construction,139973,2017-05-01
+2017,5,Jeju,,5140169,2017-05-01
+2017,5,Jeju,,449453,2017-05-01
+2017,5,Jeju,,3348162,2017-05-01
+2017,5,Jeju,,399,2017-05-01
+2017,6,Jeju,Health and Social Welfare Services,4531902,2017-06-01
+2017,6,Jeju,Mining,7061009,2017-06-01
+2017,6,Jeju,Education Services,4877569,2017-06-01
+2017,6,Jeju,International and Foreign Organizations,6694,2017-06-01
+2017,6,Jeju,Finance and Insurance,918045,2017-06-01
+2017,6,Jeju,"Agriculture, Forestry, and Fishing",36286044,2017-06-01
+2017,6,Jeju,Wholesale and Retail Trade,14385290,2017-06-01
+2017,6,Jeju,,391515,2017-06-01
+2017,6,Jeju,"Public Administration, Defense, and Social Security",5335015,2017-06-01
+2017,6,Jeju,,6283277,2017-06-01
+2017,6,Jeju,Transportation,5068445,2017-06-01
+2017,6,Jeju,,12929505,2017-06-01
+2017,6,Jeju,"Professional, Scientific, and Technical Services",1472339,2017-06-01
+2017,6,Jeju,Manufacturing,8092510,2017-06-01
+2017,6,Jeju,,4034078,2017-06-01
+2017,6,Jeju,,3439047,2017-06-01
+2017,6,Jeju,,5019054,2017-06-01
+2017,6,Jeju,Accommodation and Food Services,9917887,2017-06-01
+2017,6,Jeju,Construction,192419,2017-06-01
+2017,6,Jeju,,28744479,2017-06-01
+2017,6,Jeju,,357,2017-06-01
+2017,7,Jeju,Health and Social Welfare Services,5892097,2017-07-01
+2017,7,Jeju,Wholesale and Retail Trade,17725596,2017-07-01
+2017,7,Jeju,"Agriculture, Forestry, and Fishing",36837617,2017-07-01
+2017,7,Jeju,Finance and Insurance,1009737,2017-07-01
+2017,7,Jeju,Education Services,6669161,2017-07-01
+2017,7,Jeju,Mining,201839,2017-07-01
+2017,7,Jeju,Real Estate,35756736,2017-07-01
+2017,7,Jeju,International and Foreign Organizations,8989,2017-07-01
+2017,7,Jeju,,635570,2017-07-01
+2017,7,Jeju,,2940415,2017-07-01
+2017,7,Jeju,Accommodation and Food Services,30090148,2017-07-01
+2017,7,Jeju,,7917570,2017-07-01
+2017,7,Jeju,,6170270,2017-07-01
+2017,7,Jeju,,6192676,2017-07-01
+2017,7,Jeju,"Professional, Scientific, and Technical Services",1656605,2017-07-01
+2017,7,Jeju,,4220808,2017-07-01
+2017,7,Jeju,Manufacturing,17274811,2017-07-01
+2017,7,Jeju,"Associations and Organizations, Repair, and Other Personal Services",5169844,2017-07-01
+2017,7,Jeju,"Water, Sewerage, Waste Management, and Remediation Activities",13492146,2017-07-01
+2017,7,Jeju,Construction,231494,2017-07-01
+2017,7,Jeju,,435,2017-07-01
+2017,8,Jeju,Mining,187888,2017-08-01
+2017,8,Jeju,,694302,2017-08-01
+2017,8,Jeju,Education Services,6950991,2017-08-01
+2017,8,Jeju,International and Foreign Organizations,10930,2017-08-01
+2017,8,Jeju,"Agriculture, Forestry, and Fishing",41958962,2017-08-01
+2017,8,Jeju,Wholesale and Retail Trade,21263990,2017-08-01
+2017,8,Jeju,Health and Social Welfare Services,6612625,2017-08-01
+2017,8,Jeju,Real Estate,44460890,2017-08-01
+2017,8,Jeju,"Water, Sewerage, Waste Management, and Remediation Activities",14172358,2017-08-01
+2017,8,Jeju,Finance and Insurance,1253102,2017-08-01
+2017,8,Jeju,,8744121,2017-08-01
+2017,8,Jeju,,6682591,2017-08-01
+2017,8,Jeju,,2920004,2017-08-01
+2017,8,Jeju,"Professional, Scientific, and Technical Services",1897524,2017-08-01
+2017,8,Jeju,,4522624,2017-08-01
+2017,8,Jeju,Manufacturing,18385316,2017-08-01
+2017,8,Jeju,"Associations and Organizations, Repair, and Other Personal Services",5623318,2017-08-01
+2017,8,Jeju,,7319062,2017-08-01
+2017,8,Jeju,Accommodation and Food Services,36351815,2017-08-01
+2017,8,Jeju,Construction,338392,2017-08-01
+2017,8,Jeju,,683,2017-08-01
+2017,9,Jeju,Real Estate,37490209,2017-09-01
+2017,9,Jeju,Mining,209202,2017-09-01
+2017,9,Jeju,Education Services,6890286,2017-09-01
+2017,9,Jeju,International and Foreign Organizations,9780,2017-09-01
+2017,9,Jeju,Finance and Insurance,1097446,2017-09-01
+2017,9,Jeju,"Agriculture, Forestry, and Fishing",39404862,2017-09-01
+2017,9,Jeju,Wholesale and Retail Trade,18528586,2017-09-01
+2017,9,Jeju,Health and Social Welfare Services,5272285,2017-09-01
+2017,9,Jeju,,547365,2017-09-01
+2017,9,Jeju,"Associations and Organizations, Repair, and Other Personal Services",5195833,2017-09-01
+2017,9,Jeju,Accommodation and Food Services,29530847,2017-09-01
+2017,9,Jeju,,6779189,2017-09-01
+2017,9,Jeju,,5926379,2017-09-01
+2017,9,Jeju,,3152459,2017-09-01
+2017,9,Jeju,"Professional, Scientific, and Technical Services",1629034,2017-09-01
+2017,9,Jeju,,4230610,2017-09-01
+2017,9,Jeju,Manufacturing,18225228,2017-09-01
+2017,9,Jeju,,6358546,2017-09-01
+2017,9,Jeju,"Water, Sewerage, Waste Management, and Remediation Activities",13799481,2017-09-01
+2017,9,Jeju,Construction,306510,2017-09-01
+2017,9,Jeju,,468,2017-09-01
+2017,10,Jeju,Real Estate,29058205,2017-10-01
+2017,10,Jeju,Education Services,4766334,2017-10-01
+2017,10,Jeju,International and Foreign Organizations,6514,2017-10-01
+2017,10,Jeju,Mining,145404,2017-10-01
+2017,10,Jeju,"Agriculture, Forestry, and Fishing",35674971,2017-10-01
+2017,10,Jeju,Wholesale and Retail Trade,15046117,2017-10-01
+2017,10,Jeju,Health and Social Welfare Services,4154690,2017-10-01
+2017,10,Jeju,,416036,2017-10-01
+2017,10,Jeju,Finance and Insurance,804558,2017-10-01
+2017,10,Jeju,Accommodation and Food Services,23312653,2017-10-01
+2017,10,Jeju,,5569306,2017-10-01
+2017,10,Jeju,,5165730,2017-10-01
+2017,10,Jeju,,2296163,2017-10-01
+2017,10,Jeju,"Professional, Scientific, and Technical Services",1222399,2017-10-01
+2017,10,Jeju,,3794745,2017-10-01
+2017,10,Jeju,Manufacturing,15544398,2017-10-01
+2017,10,Jeju,"Associations and Organizations, Repair, and Other Personal Services",4701737,2017-10-01
+2017,10,Jeju,,5878145,2017-10-01
+2017,10,Jeju,"Water, Sewerage, Waste Management, and Remediation Activities",13291142,2017-10-01
+2017,10,Jeju,Construction,242462,2017-10-01
+2017,10,Jeju,,394,2017-10-01
+2017,11,Jeju,Wholesale and Retail Trade,13994377,2017-11-01
+2017,11,Jeju,"Agriculture, Forestry, and Fishing",37143663,2017-11-01
+2017,11,Jeju,Mining,226732,2017-11-01
+2017,11,Jeju,International and Foreign Organizations,7696,2017-11-01
+2017,11,Jeju,Education Services,5484362,2017-11-01
+2017,11,Jeju,Health and Social Welfare Services,4502372,2017-11-01
+2017,11,Jeju,Finance and Insurance,770363,2017-11-01
+2017,11,Jeju,Real Estate,29379497,2017-11-01
+2017,11,Jeju,,4873428,2017-11-01
+2017,11,Jeju,"Water, Sewerage, Waste Management, and Remediation Activities",13505819,2017-11-01
+2017,11,Jeju,Accommodation and Food Services,23925422,2017-11-01
+2017,11,Jeju,,5675221,2017-11-01
+2017,11,Jeju,,2430763,2017-11-01
+2017,11,Jeju,"Professional, Scientific, and Technical Services",1312594,2017-11-01
+2017,11,Jeju,,3753646,2017-11-01
+2017,11,Jeju,Manufacturing,16981126,2017-11-01
+2017,11,Jeju,,5830812,2017-11-01
+2017,11,Jeju,,467903,2017-11-01
+2017,11,Jeju,Construction,279412,2017-11-01
+2017,11,Jeju,"Associations and Organizations, Repair, and Other Personal Services",5339229,2017-11-01
+2017,11,Jeju,,440,2017-11-01
+2017,12,Jeju,Wholesale and Retail Trade,14402241,2017-12-01
+2017,12,Jeju,"Agriculture, Forestry, and Fishing",38214928,2017-12-01
+2017,12,Jeju,Finance and Insurance,913306,2017-12-01
+2017,12,Jeju,,6598609,2017-12-01
+2017,12,Jeju,Education Services,7252358,2017-12-01
+2017,12,Jeju,Mining,232565,2017-12-01
+2017,12,Jeju,Health and Social Welfare Services,5953998,2017-12-01
+2017,12,Jeju,International and Foreign Organizations,17861,2017-12-01
+2017,12,Jeju,Real Estate,34449360,2017-12-01
+2017,12,Jeju,,6397690,2017-12-01
+2017,12,Jeju,"Water, Sewerage, Waste Management, and Remediation Activities",13303205,2017-12-01
+2017,12,Jeju,Accommodation and Food Services,27940606,2017-12-01
+2017,12,Jeju,,5176691,2017-12-01
+2017,12,Jeju,,3226007,2017-12-01
+2017,12,Jeju,"Professional, Scientific, and Technical Services",1692938,2017-12-01
+2017,12,Jeju,,3809267,2017-12-01
+2017,12,Jeju,Manufacturing,17879235,2017-12-01
+2017,12,Jeju,Construction,380000,2017-12-01
+2017,12,Jeju,,663782,2017-12-01
+2017,12,Jeju,"Associations and Organizations, Repair, and Other Personal Services",6283279,2017-12-01
+2017,12,Jeju,,510,2017-12-01
+2018,1,Jeju,Health and Social Welfare Services,6707082,2018-01-01
+2018,1,Jeju,Mining,225154,2018-01-01
+2018,1,Jeju,Education Services,7200476,2018-01-01
+2018,1,Jeju,International and Foreign Organizations,21374,2018-01-01
+2018,1,Jeju,Finance and Insurance,1024420,2018-01-01
+2018,1,Jeju,"Agriculture, Forestry, and Fishing",40862576,2018-01-01
+2018,1,Jeju,Wholesale and Retail Trade,15390439,2018-01-01
+2018,1,Jeju,Real Estate,38888156,2018-01-01
+2018,1,Jeju,,7192114,2018-01-01
+2018,1,Jeju,"Water, Sewerage, Waste Management, and Remediation Activities",13679046,2018-01-01
+2018,1,Jeju,Accommodation and Food Services,31543579,2018-01-01
+2018,1,Jeju,,6563819,2018-01-01
+2018,1,Jeju,,5435371,2018-01-01
+2018,1,Jeju,,2614694,2018-01-01
+2018,1,Jeju,"Professional, Scientific, and Technical Services",1947381,2018-01-01
+2018,1,Jeju,,3941360,2018-01-01
+2018,1,Jeju,Manufacturing,17415871,2018-01-01
+2018,1,Jeju,,1003668,2018-01-01
+2018,1,Jeju,Construction,459769,2018-01-01
+2018,1,Jeju,"Associations and Organizations, Repair, and Other Personal Services",7009672,2018-01-01
+2018,1,Jeju,,505,2018-01-01
+2018,2,Jeju,Real Estate,40827701,2018-02-01
+2018,2,Jeju,Mining,139416,2018-02-01
+2018,2,Jeju,Education Services,6729805,2018-02-01
+2018,2,Jeju,International and Foreign Organizations,27378,2018-02-01
+2018,2,Jeju,Finance and Insurance,1138263,2018-02-01
+2018,2,Jeju,"Agriculture, Forestry, and Fishing",43422580,2018-02-01
+2018,2,Jeju,Wholesale and Retail Trade,15691741,2018-02-01
+2018,2,Jeju,Health and Social Welfare Services,6884273,2018-02-01
+2018,2,Jeju,,1027189,2018-02-01
+2018,2,Jeju,"Associations and Organizations, Repair, and Other Personal Services",7373196,2018-02-01
+2018,2,Jeju,Accommodation and Food Services,31824866,2018-02-01
+2018,2,Jeju,,6563607,2018-02-01
+2018,2,Jeju,,7324931,2018-02-01
+2018,2,Jeju,,5295510,2018-02-01
+2018,2,Jeju,,2662859,2018-02-01
+2018,2,Jeju,"Professional, Scientific, and Technical Services",1951922,2018-02-01
+2018,2,Jeju,,3873470,2018-02-01
+2018,2,Jeju,Manufacturing,15831569,2018-02-01
+2018,2,Jeju,"Water, Sewerage, Waste Management, and Remediation Activities",13652593,2018-02-01
+2018,2,Jeju,Construction,538842,2018-02-01
+2018,2,Jeju,,540,2018-02-01
+2018,3,Jeju,Real Estate,31895496,2018-03-01
+2018,3,Jeju,Mining,155597,2018-03-01
+2018,3,Jeju,Education Services,6101837,2018-03-01
+2018,3,Jeju,International and Foreign Organizations,15844,2018-03-01
+2018,3,Jeju,Finance and Insurance,847028,2018-03-01
+2018,3,Jeju,"Agriculture, Forestry, and Fishing",37133130,2018-03-01
+2018,3,Jeju,Wholesale and Retail Trade,13382845,2018-03-01
+2018,3,Jeju,Health and Social Welfare Services,5607172,2018-03-01
+2018,3,Jeju,,779983,2018-03-01
+2018,3,Jeju,"Associations and Organizations, Repair, and Other Personal Services",5949529,2018-03-01
+2018,3,Jeju,Accommodation and Food Services,25848058,2018-03-01
+2018,3,Jeju,,5590086,2018-03-01
+2018,3,Jeju,,4834418,2018-03-01
+2018,3,Jeju,,3054225,2018-03-01
+2018,3,Jeju,"Professional, Scientific, and Technical Services",1645084,2018-03-01
+2018,3,Jeju,,3553062,2018-03-01
+2018,3,Jeju,Manufacturing,15519347,2018-03-01
+2018,3,Jeju,,6353873,2018-03-01
+2018,3,Jeju,"Water, Sewerage, Waste Management, and Remediation Activities",12781715,2018-03-01
+2018,3,Jeju,Construction,772586,2018-03-01
+2018,3,Jeju,,494,2018-03-01
+2018,4,Jeju,Health and Social Welfare Services,5013987,2018-04-01
+2018,4,Jeju,Wholesale and Retail Trade,14270778,2018-04-01
+2018,4,Jeju,Education Services,5795563,2018-04-01
+2018,4,Jeju,Finance and Insurance,815935,2018-04-01
+2018,4,Jeju,International and Foreign Organizations,11190,2018-04-01
+2018,4,Jeju,Real Estate,31014544,2018-04-01
+2018,4,Jeju,"Agriculture, Forestry, and Fishing",38633773,2018-04-01
+2018,4,Jeju,,663606,2018-04-01
+2018,4,Jeju,,3320233,2018-04-01
+2018,4,Jeju,Accommodation and Food Services,24969038,2018-04-01
+2018,4,Jeju,,5476658,2018-04-01
+2018,4,Jeju,,5140227,2018-04-01
+2018,4,Jeju,"Professional, Scientific, and Technical Services",1483065,2018-04-01
+2018,4,Jeju,,3693249,2018-04-01
+2018,4,Jeju,Manufacturing,16356618,2018-04-01
+2018,4,Jeju,"Associations and Organizations, Repair, and Other Personal Services",5885648,2018-04-01
+2018,4,Jeju,Mining,229004,2018-04-01
+2018,4,Jeju,"Water, Sewerage, Waste Management, and Remediation Activities",13876731,2018-04-01
+2018,4,Jeju,,5888327,2018-04-01
+2018,4,Jeju,Construction,685578,2018-04-01
+2018,4,Jeju,,467,2018-04-01
+2018,5,Jeju,Health and Social Welfare Services,4592485,2018-05-01
+2018,5,Jeju,Wholesale and Retail Trade,14209330,2018-05-01
+2018,5,Jeju,"Agriculture, Forestry, and Fishing",35809905,2018-05-01
+2018,5,Jeju,Mining,215039,2018-05-01
+2018,5,Jeju,International and Foreign Organizations,7056,2018-05-01
+2018,5,Jeju,Education Services,5051123,2018-05-01
+2018,5,Jeju,Real Estate,29065211,2018-05-01
+2018,5,Jeju,Finance and Insurance,743115,2018-05-01
+2018,5,Jeju,,544761,2018-05-01
+2018,5,Jeju,,5087325,2018-05-01
+2018,5,Jeju,Accommodation and Food Services,23757520,2018-05-01
+2018,5,Jeju,,5200179,2018-05-01
+2018,5,Jeju,,3641559,2018-05-01
+2018,5,Jeju,"Professional, Scientific, and Technical Services",1317391,2018-05-01
+2018,5,Jeju,,3753680,2018-05-01
+2018,5,Jeju,Manufacturing,15037349,2018-05-01
+2018,5,Jeju,"Associations and Organizations, Repair, and Other Personal Services",5232305,2018-05-01
+2018,5,Jeju,,5477225,2018-05-01
+2018,5,Jeju,"Water, Sewerage, Waste Management, and Remediation Activities",13311643,2018-05-01
+2018,5,Jeju,,458,2018-05-01
+2018,5,Jeju,Construction,653362,2018-05-01
+2018,6,Jeju,Health and Social Welfare Services,4681637,2018-06-01
+2018,6,Jeju,Wholesale and Retail Trade,15771262,2018-06-01
+2018,6,Jeju,"Agriculture, Forestry, and Fishing",36524553,2018-06-01
+2018,6,Jeju,Mining,212074,2018-06-01
+2018,6,Jeju,International and Foreign Organizations,6422,2018-06-01
+2018,6,Jeju,Education Services,5280491,2018-06-01
+2018,6,Jeju,Real Estate,31305806,2018-06-01
+2018,6,Jeju,Finance and Insurance,824239,2018-06-01
+2018,6,Jeju,,526324,2018-06-01
+2018,6,Jeju,,5637668,2018-06-01
+2018,6,Jeju,Accommodation and Food Services,25074764,2018-06-01
+2018,6,Jeju,,5833162,2018-06-01
+2018,6,Jeju,,5648789,2018-06-01
+2018,6,Jeju,,3019489,2018-06-01
+2018,6,Jeju,"Professional, Scientific, and Technical Services",1354741,2018-06-01
+2018,6,Jeju,,3962691,2018-06-01
+2018,6,Jeju,Manufacturing,19542460,2018-06-01
+2018,6,Jeju,"Associations and Organizations, Repair, and Other Personal Services",5147098,2018-06-01
+2018,6,Jeju,"Water, Sewerage, Waste Management, and Remediation Activities",13634485,2018-06-01
+2018,6,Jeju,Construction,709814,2018-06-01
+2018,6,Jeju,,401,2018-06-01
+2018,7,Jeju,Health and Social Welfare Services,5799877,2018-07-01
+2018,7,Jeju,Wholesale and Retail Trade,17985623,2018-07-01
+2018,7,Jeju,Education Services,6605839,2018-07-01
+2018,7,Jeju,Finance and Insurance,969902,2018-07-01
+2018,7,Jeju,International and Foreign Organizations,7285,2018-07-01
+2018,7,Jeju,Real Estate,36143237,2018-07-01
+2018,7,Jeju,"Agriculture, Forestry, and Fishing",37076750,2018-07-01
+2018,7,Jeju,,576600,2018-07-01
+2018,7,Jeju,,3955776,2018-07-01
+2018,7,Jeju,Accommodation and Food Services,29798449,2018-07-01
+2018,7,Jeju,,7365321,2018-07-01
+2018,7,Jeju,,6629610,2018-07-01
+2018,7,Jeju,"Professional, Scientific, and Technical Services",1528320,2018-07-01
+2018,7,Jeju,,4248474,2018-07-01
+2018,7,Jeju,Manufacturing,19496802,2018-07-01
+2018,7,Jeju,"Associations and Organizations, Repair, and Other Personal Services",5139042,2018-07-01
+2018,7,Jeju,Mining,200063,2018-07-01
+2018,7,Jeju,"Water, Sewerage, Waste Management, and Remediation Activities",13402495,2018-07-01
+2018,7,Jeju,,6211853,2018-07-01
+2018,7,Jeju,Construction,805497,2018-07-01
+2018,7,Jeju,,481,2018-07-01
+2018,8,Jeju,Real Estate,46662329,2018-08-01
+2018,8,Jeju,Mining,216731,2018-08-01
+2018,8,Jeju,Education Services,6897676,2018-08-01
+2018,8,Jeju,International and Foreign Organizations,11781,2018-08-01
+2018,8,Jeju,Finance and Insurance,1249073,2018-08-01
+2018,8,Jeju,"Agriculture, Forestry, and Fishing",44465334,2018-08-01
+2018,8,Jeju,Wholesale and Retail Trade,22318576,2018-08-01
+2018,8,Jeju,Health and Social Welfare Services,6753059,2018-08-01
+2018,8,Jeju,,693323,2018-08-01
+2018,8,Jeju,,7135856,2018-08-01
+2018,8,Jeju,Accommodation and Food Services,37946834,2018-08-01
+2018,8,Jeju,,8765847,2018-08-01
+2018,8,Jeju,,7485343,2018-08-01
+2018,8,Jeju,,4538336,2018-08-01
+2018,8,Jeju,"Professional, Scientific, and Technical Services",1861474,2018-08-01
+2018,8,Jeju,,4687374,2018-08-01
+2018,8,Jeju,Manufacturing,20105858,2018-08-01
+2018,8,Jeju,"Associations and Organizations, Repair, and Other Personal Services",5582166,2018-08-01
+2018,8,Jeju,"Water, Sewerage, Waste Management, and Remediation Activities",14111439,2018-08-01
+2018,8,Jeju,Construction,888784,2018-08-01
+2018,8,Jeju,,728,2018-08-01
+2018,9,Jeju,Wholesale and Retail Trade,19932992,2018-09-01
+2018,9,Jeju,"Agriculture, Forestry, and Fishing",42063464,2018-09-01
+2018,9,Jeju,Finance and Insurance,1095248,2018-09-01
+2018,9,Jeju,,6519158,2018-09-01
+2018,9,Jeju,Education Services,7059533,2018-09-01
+2018,9,Jeju,Mining,202169,2018-09-01
+2018,9,Jeju,Health and Social Welfare Services,5556591,2018-09-01
+2018,9,Jeju,International and Foreign Organizations,9304,2018-09-01
+2018,9,Jeju,Real Estate,40381602,2018-09-01
+2018,9,Jeju,Manufacturing,18918418,2018-09-01
+2018,9,Jeju,"Water, Sewerage, Waste Management, and Remediation Activities",13601648,2018-09-01
+2018,9,Jeju,Accommodation and Food Services,31385813,2018-09-01
+2018,9,Jeju,,6521349,2018-09-01
+2018,9,Jeju,,6544365,2018-09-01
+2018,9,Jeju,,3828432,2018-09-01
+2018,9,Jeju,"Professional, Scientific, and Technical Services",1488415,2018-09-01
+2018,9,Jeju,,4336452,2018-09-01
+2018,9,Jeju,Construction,833293,2018-09-01
+2018,9,Jeju,,578209,2018-09-01
+2018,9,Jeju,"Associations and Organizations, Repair, and Other Personal Services",5330040,2018-09-01
+2018,9,Jeju,,504,2018-09-01
+2018,10,Jeju,Wholesale and Retail Trade,15624180,2018-10-01
+2018,10,Jeju,"Agriculture, Forestry, and Fishing",36491647,2018-10-01
+2018,10,Jeju,Mining,167898,2018-10-01
+2018,10,Jeju,International and Foreign Organizations,7529,2018-10-01
+2018,10,Jeju,Education Services,5117550,2018-10-01
+2018,10,Jeju,Health and Social Welfare Services,4294069,2018-10-01
+2018,10,Jeju,Finance and Insurance,783657,2018-10-01
+2018,10,Jeju,Real Estate,30018016,2018-10-01
+2018,10,Jeju,,5485001,2018-10-01
+2018,10,Jeju,"Water, Sewerage, Waste Management, and Remediation Activities",12915428,2018-10-01
+2018,10,Jeju,Accommodation and Food Services,23865164,2018-10-01
+2018,10,Jeju,,5562038,2018-10-01
+2018,10,Jeju,,4689044,2018-10-01
+2018,10,Jeju,"Professional, Scientific, and Technical Services",1191035,2018-10-01
+2018,10,Jeju,,3998136,2018-10-01
+2018,10,Jeju,Manufacturing,15936422,2018-10-01
+2018,10,Jeju,,5443269,2018-10-01
+2018,10,Jeju,,443369,2018-10-01
+2018,10,Jeju,Construction,752446,2018-10-01
+2018,10,Jeju,"Associations and Organizations, Repair, and Other Personal Services",4877836,2018-10-01
+2018,10,Jeju,,433,2018-10-01
+2018,11,Jeju,Wholesale and Retail Trade,14930524,2018-11-01
+2018,11,Jeju,"Agriculture, Forestry, and Fishing",38122988,2018-11-01
+2018,11,Jeju,Finance and Insurance,775195,2018-11-01
+2018,11,Jeju,,5516849,2018-11-01
+2018,11,Jeju,Education Services,5642716,2018-11-01
+2018,11,Jeju,Mining,224711,2018-11-01
+2018,11,Jeju,Health and Social Welfare Services,4697205,2018-11-01
+2018,11,Jeju,International and Foreign Organizations,10247,2018-11-01
+2018,11,Jeju,Real Estate,30317033,2018-11-01
+2018,11,Jeju,,5490326,2018-11-01
+2018,11,Jeju,"Water, Sewerage, Waste Management, and Remediation Activities",13000506,2018-11-01
+2018,11,Jeju,Accommodation and Food Services,24628380,2018-11-01
+2018,11,Jeju,,5348076,2018-11-01
+2018,11,Jeju,,3987453,2018-11-01
+2018,11,Jeju,"Professional, Scientific, and Technical Services",1366023,2018-11-01
+2018,11,Jeju,,3970972,2018-11-01
+2018,11,Jeju,Manufacturing,13020034,2018-11-01
+2018,11,Jeju,Construction,820705,2018-11-01
+2018,11,Jeju,,477021,2018-11-01
+2018,11,Jeju,"Associations and Organizations, Repair, and Other Personal Services",5454515,2018-11-01
+2018,11,Jeju,,503,2018-11-01
+2018,12,Jeju,Health and Social Welfare Services,5670987,2018-12-01
+2018,12,Jeju,Mining,227065,2018-12-01
+2018,12,Jeju,Education Services,6689263,2018-12-01
+2018,12,Jeju,International and Foreign Organizations,17168,2018-12-01
+2018,12,Jeju,Finance and Insurance,840988,2018-12-01
+2018,12,Jeju,"Agriculture, Forestry, and Fishing",38430844,2018-12-01
+2018,12,Jeju,Wholesale and Retail Trade,15136618,2018-12-01
+2018,12,Jeju,Real Estate,33057455,2018-12-01
+2018,12,Jeju,,6265109,2018-12-01
+2018,12,Jeju,"Water, Sewerage, Waste Management, and Remediation Activities",12653655,2018-12-01
+2018,12,Jeju,Accommodation and Food Services,27063465,2018-12-01
+2018,12,Jeju,,5918829,2018-12-01
+2018,12,Jeju,,5446175,2018-12-01
+2018,12,Jeju,,4369339,2018-12-01
+2018,12,Jeju,"Professional, Scientific, and Technical Services",1589566,2018-12-01
+2018,12,Jeju,,3989373,2018-12-01
+2018,12,Jeju,Manufacturing,16580815,2018-12-01
+2018,12,Jeju,,550614,2018-12-01
+2018,12,Jeju,Construction,954302,2018-12-01
+2018,12,Jeju,"Associations and Organizations, Repair, and Other Personal Services",6000878,2018-12-01
+2018,12,Jeju,,512,2018-12-01
+2019,1,Jeju,Health and Social Welfare Services,6722048,2019-01-01
+2019,1,Jeju,Wholesale and Retail Trade,16669441,2019-01-01
+2019,1,Jeju,"Agriculture, Forestry, and Fishing",42529989,2019-01-01
+2019,1,Jeju,Mining,228569,2019-01-01
+2019,1,Jeju,Education Services,7335320,2019-01-01
+2019,1,Jeju,Real Estate,39543031,2019-01-01
+2019,1,Jeju,International and Foreign Organizations,22437,2019-01-01
+2019,1,Jeju,,649694,2019-01-01
+2019,1,Jeju,,5822943,2019-01-01
+2019,1,Jeju,Accommodation and Food Services,32060268,2019-01-01
+2019,1,Jeju,,6633522,2019-01-01
+2019,1,Jeju,,7107490,2019-01-01
+2019,1,Jeju,,4293645,2019-01-01
+2019,1,Jeju,"Professional, Scientific, and Technical Services",1838345,2019-01-01
+2019,1,Jeju,,4125126,2019-01-01
+2019,1,Jeju,Manufacturing,18058793,2019-01-01
+2019,1,Jeju,"Associations and Organizations, Repair, and Other Personal Services",7111532,2019-01-01
+2019,1,Jeju,"Water, Sewerage, Waste Management, and Remediation Activities",13482141,2019-01-01
+2019,1,Jeju,Construction,1112944,2019-01-01
+2019,1,Jeju,Finance and Insurance,1030091,2019-01-01
+2019,1,Jeju,,619,2019-01-01
+2019,2,Jeju,Wholesale and Retail Trade,16450998,2019-02-01
+2019,2,Jeju,"Agriculture, Forestry, and Fishing",43017742,2019-02-01
+2019,2,Jeju,Finance and Insurance,1016340,2019-02-01
+2019,2,Jeju,,6869068,2019-02-01
+2019,2,Jeju,Education Services,5915104,2019-02-01
+2019,2,Jeju,Mining,172389,2019-02-01
+2019,2,Jeju,Health and Social Welfare Services,6350122,2019-02-01
+2019,2,Jeju,International and Foreign Organizations,22053,2019-02-01
+2019,2,Jeju,Real Estate,39014653,2019-02-01
+2019,2,Jeju,,6356017,2019-02-01
+2019,2,Jeju,"Water, Sewerage, Waste Management, and Remediation Activities",13345631,2019-02-01
+2019,2,Jeju,Accommodation and Food Services,30866937,2019-02-01
+2019,2,Jeju,,5413335,2019-02-01
+2019,2,Jeju,,3568776,2019-02-01
+2019,2,Jeju,"Professional, Scientific, and Technical Services",1581935,2019-02-01
+2019,2,Jeju,,3872676,2019-02-01
+2019,2,Jeju,Manufacturing,15803220,2019-02-01
+2019,2,Jeju,Construction,1025086,2019-02-01
+2019,2,Jeju,,601605,2019-02-01
+2019,2,Jeju,"Associations and Organizations, Repair, and Other Personal Services",7104709,2019-02-01
+2019,2,Jeju,,534,2019-02-01
+2019,3,Jeju,Wholesale and Retail Trade,14553707,2019-03-01
+2019,3,Jeju,"Agriculture, Forestry, and Fishing",38995411,2019-03-01
+2019,3,Jeju,Finance and Insurance,861585,2019-03-01
+2019,3,Jeju,,6286849,2019-03-01
+2019,3,Jeju,Education Services,6168411,2019-03-01
+2019,3,Jeju,Mining,188289,2019-03-01
+2019,3,Jeju,Health and Social Welfare Services,5710057,2019-03-01
+2019,3,Jeju,International and Foreign Organizations,18225,2019-03-01
+2019,3,Jeju,Real Estate,33507692,2019-03-01
+2019,3,Jeju,,6031364,2019-03-01
+2019,3,Jeju,"Water, Sewerage, Waste Management, and Remediation Activities",12779853,2019-03-01
+2019,3,Jeju,Accommodation and Food Services,27050359,2019-03-01
+2019,3,Jeju,,5149807,2019-03-01
+2019,3,Jeju,,3735312,2019-03-01
+2019,3,Jeju,"Professional, Scientific, and Technical Services",1499957,2019-03-01
+2019,3,Jeju,,3762555,2019-03-01
+2019,3,Jeju,Construction,968427,2019-03-01
+2019,3,Jeju,"Associations and Organizations, Repair, and Other Personal Services",6066455,2019-03-01
+2019,3,Jeju,,525054,2019-03-01
+2019,3,Jeju,Manufacturing,16112637,2019-03-01
+2019,3,Jeju,,440,2019-03-01
+2019,4,Jeju,Health and Social Welfare Services,5336687,2019-04-01
+2019,4,Jeju,Mining,215152,2019-04-01
+2019,4,Jeju,Education Services,6259211,2019-04-01
+2019,4,Jeju,International and Foreign Organizations,14667,2019-04-01
+2019,4,Jeju,Finance and Insurance,825953,2019-04-01
+2019,4,Jeju,"Agriculture, Forestry, and Fishing",41567283,2019-04-01
+2019,4,Jeju,Wholesale and Retail Trade,15503229,2019-04-01
+2019,4,Jeju,Real Estate,33301110,2019-04-01
+2019,4,Jeju,,6080570,2019-04-01
+2019,4,Jeju,"Water, Sewerage, Waste Management, and Remediation Activities",13866034,2019-04-01
+2019,4,Jeju,Accommodation and Food Services,26669508,2019-04-01
+2019,4,Jeju,,5898008,2019-04-01
+2019,4,Jeju,,5204659,2019-04-01
+2019,4,Jeju,,2487796,2019-04-01
+2019,4,Jeju,"Professional, Scientific, and Technical Services",1418269,2019-04-01
+2019,4,Jeju,,4009996,2019-04-01
+2019,4,Jeju,Manufacturing,16805886,2019-04-01
+2019,4,Jeju,,478045,2019-04-01
+2019,4,Jeju,Construction,950643,2019-04-01
+2019,4,Jeju,"Associations and Organizations, Repair, and Other Personal Services",6092150,2019-04-01
+2019,4,Jeju,,462,2019-04-01
+2019,5,Jeju,Real Estate,30571620,2019-05-01
+2019,5,Jeju,Mining,166824,2019-05-01
+2019,5,Jeju,Education Services,5041377,2019-05-01
+2019,5,Jeju,Finance and Insurance,731945,2019-05-01
+2019,5,Jeju,"Agriculture, Forestry, and Fishing",38778825,2019-05-01
+2019,5,Jeju,Wholesale and Retail Trade,15539287,2019-05-01
+2019,5,Jeju,Health and Social Welfare Services,4645053,2019-05-01
+2019,5,Jeju,,427174,2019-05-01
+2019,5,Jeju,,2389018,2019-05-01
+2019,5,Jeju,Accommodation and Food Services,24350197,2019-05-01
+2019,5,Jeju,,5825276,2019-05-01
+2019,5,Jeju,,5468313,2019-05-01
+2019,5,Jeju,,5710783,2019-05-01
+2019,5,Jeju,"Professional, Scientific, and Technical Services",1244163,2019-05-01
+2019,5,Jeju,,4059937,2019-05-01
+2019,5,Jeju,Manufacturing,16161747,2019-05-01
+2019,5,Jeju,"Associations and Organizations, Repair, and Other Personal Services",5222973,2019-05-01
+2019,5,Jeju,"Water, Sewerage, Waste Management, and Remediation Activities",13784937,2019-05-01
+2019,5,Jeju,Construction,859604,2019-05-01
+2019,5,Jeju,International and Foreign Organizations,8011,2019-05-01
+2019,5,Jeju,,386,2019-05-01
+2019,6,Jeju,Mining,210066,2019-06-01
+2019,6,Jeju,Health and Social Welfare Services,4614964,2019-06-01
+2019,6,Jeju,Education Services,5237696,2019-06-01
+2019,6,Jeju,International and Foreign Organizations,6339,2019-06-01
+2019,6,Jeju,"Associations and Organizations, Repair, and Other Personal Services",4960914,2019-06-01
+2019,6,Jeju,"Agriculture, Forestry, and Fishing",39034472,2019-06-01
+2019,6,Jeju,Wholesale and Retail Trade,16768643,2019-06-01
+2019,6,Jeju,Real Estate,32867839,2019-06-01
+2019,6,Jeju,,6289482,2019-06-01
+2019,6,Jeju,"Water, Sewerage, Waste Management, and Remediation Activities",14168983,2019-06-01
+2019,6,Jeju,Accommodation and Food Services,25397306,2019-06-01
+2019,6,Jeju,,5697866,2019-06-01
+2019,6,Jeju,,1597926,2019-06-01
+2019,6,Jeju,"Professional, Scientific, and Technical Services",1303990,2019-06-01
+2019,6,Jeju,,4292110,2019-06-01
+2019,6,Jeju,Manufacturing,16658060,2019-06-01
+2019,6,Jeju,,5802813,2019-06-01
+2019,6,Jeju,,455444,2019-06-01
+2019,6,Jeju,Construction,803948,2019-06-01
+2019,6,Jeju,Finance and Insurance,836233,2019-06-01
+2019,6,Jeju,,368,2019-06-01
+2019,7,Jeju,Health and Social Welfare Services,5340572,2019-07-01
+2019,7,Jeju,Wholesale and Retail Trade,18004939,2019-07-01
+2019,7,Jeju,"Agriculture, Forestry, and Fishing",38237770,2019-07-01
+2019,7,Jeju,Mining,184404,2019-07-01
+2019,7,Jeju,Education Services,6131094,2019-07-01
+2019,7,Jeju,Real Estate,35381051,2019-07-01
+2019,7,Jeju,International and Foreign Organizations,7354,2019-07-01
+2019,7,Jeju,,508859,2019-07-01
+2019,7,Jeju,,7168954,2019-07-01
+2019,7,Jeju,Accommodation and Food Services,27866819,2019-07-01
+2019,7,Jeju,,6121197,2019-07-01
+2019,7,Jeju,,6270834,2019-07-01
+2019,7,Jeju,,2323812,2019-07-01
+2019,7,Jeju,"Professional, Scientific, and Technical Services",1374693,2019-07-01
+2019,7,Jeju,,4545317,2019-07-01
+2019,7,Jeju,Manufacturing,17885696,2019-07-01
+2019,7,Jeju,"Associations and Organizations, Repair, and Other Personal Services",4850140,2019-07-01
+2019,7,Jeju,"Water, Sewerage, Waste Management, and Remediation Activities",13821742,2019-07-01
+2019,7,Jeju,Construction,859421,2019-07-01
+2019,7,Jeju,Finance and Insurance,908675,2019-07-01
+2019,7,Jeju,,411,2019-07-01
+2019,8,Jeju,Wholesale and Retail Trade,22262124,2019-08-01
+2019,8,Jeju,"Agriculture, Forestry, and Fishing",43608727,2019-08-01
+2019,8,Jeju,Finance and Insurance,1154156,2019-08-01
+2019,8,Jeju,,7344731,2019-08-01
+2019,8,Jeju,Education Services,6224895,2019-08-01
+2019,8,Jeju,Mining,178015,2019-08-01
+2019,8,Jeju,Health and Social Welfare Services,6406042,2019-08-01
+2019,8,Jeju,International and Foreign Organizations,11002,2019-08-01
+2019,8,Jeju,Real Estate,46977285,2019-08-01
+2019,8,Jeju,,8046162,2019-08-01
+2019,8,Jeju,"Water, Sewerage, Waste Management, and Remediation Activities",13891575,2019-08-01
+2019,8,Jeju,Accommodation and Food Services,36744258,2019-08-01
+2019,8,Jeju,,8000117,2019-08-01
+2019,8,Jeju,,2576882,2019-08-01
+2019,8,Jeju,"Professional, Scientific, and Technical Services",1642516,2019-08-01
+2019,8,Jeju,,5100242,2019-08-01
+2019,8,Jeju,Manufacturing,19204916,2019-08-01
+2019,8,Jeju,Construction,992441,2019-08-01
+2019,8,Jeju,,666047,2019-08-01
+2019,8,Jeju,"Associations and Organizations, Repair, and Other Personal Services",5452323,2019-08-01
+2019,8,Jeju,,675,2019-08-01
+2019,9,Jeju,Health and Social Welfare Services,5501230,2019-09-01
+2019,9,Jeju,Wholesale and Retail Trade,20047345,2019-09-01
+2019,9,Jeju,"Agriculture, Forestry, and Fishing",41630738,2019-09-01
+2019,9,Jeju,Mining,120091,2019-09-01
+2019,9,Jeju,Education Services,6806226,2019-09-01
+2019,9,Jeju,Real Estate,41663278,2019-09-01
+2019,9,Jeju,International and Foreign Organizations,9898,2019-09-01
+2019,9,Jeju,,528852,2019-09-01
+2019,9,Jeju,,6992773,2019-09-01
+2019,9,Jeju,Accommodation and Food Services,30903215,2019-09-01
+2019,9,Jeju,,6304686,2019-09-01
+2019,9,Jeju,,6937711,2019-09-01
+2019,9,Jeju,,3288795,2019-09-01
+2019,9,Jeju,"Professional, Scientific, and Technical Services",1419066,2019-09-01
+2019,9,Jeju,,4934382,2019-09-01
+2019,9,Jeju,Manufacturing,17329658,2019-09-01
+2019,9,Jeju,"Associations and Organizations, Repair, and Other Personal Services",5161269,2019-09-01
+2019,9,Jeju,"Water, Sewerage, Waste Management, and Remediation Activities",13298062,2019-09-01
+2019,9,Jeju,,557,2019-09-01
+2019,9,Jeju,Finance and Insurance,1023172,2019-09-01
+2019,9,Jeju,Construction,1171839,2019-09-01
+2019,10,Jeju,Health and Social Welfare Services,4651334,2019-10-01
+2019,10,Jeju,,6223248,2019-10-01
+2019,10,Jeju,Mining,188632,2019-10-01
+2019,10,Jeju,Education Services,5702784,2019-10-01
+2019,10,Jeju,International and Foreign Organizations,7416,2019-10-01
+2019,10,Jeju,Finance and Insurance,831860,2019-10-01
+2019,10,Jeju,"Agriculture, Forestry, and Fishing",36960232,2019-10-01
+2019,10,Jeju,Wholesale and Retail Trade,16805820,2019-10-01
+2019,10,Jeju,Real Estate,34014529,2019-10-01
+2019,10,Jeju,Construction,1496292,2019-10-01
+2019,10,Jeju,"Water, Sewerage, Waste Management, and Remediation Activities",13477063,2019-10-01
+2019,10,Jeju,Accommodation and Food Services,25436838,2019-10-01
+2019,10,Jeju,,5829859,2019-10-01
+2019,10,Jeju,,6248588,2019-10-01
+2019,10,Jeju,,3092253,2019-10-01
+2019,10,Jeju,"Professional, Scientific, and Technical Services",1345484,2019-10-01
+2019,10,Jeju,,4787961,2019-10-01
+2019,10,Jeju,Manufacturing,17645331,2019-10-01
+2019,10,Jeju,,460135,2019-10-01
+2019,10,Jeju,"Associations and Organizations, Repair, and Other Personal Services",4869259,2019-10-01
+2019,10,Jeju,,425,2019-10-01
+2019,11,Jeju,Wholesale and Retail Trade,15710569,2019-11-01
+2019,11,Jeju,"Agriculture, Forestry, and Fishing",38382983,2019-11-01
+2019,11,Jeju,Finance and Insurance,764392,2019-11-01
+2019,11,Jeju,,5973097,2019-11-01
+2019,11,Jeju,Education Services,5606959,2019-11-01
+2019,11,Jeju,Mining,221229,2019-11-01
+2019,11,Jeju,Health and Social Welfare Services,4621497,2019-11-01
+2019,11,Jeju,International and Foreign Organizations,9525,2019-11-01
+2019,11,Jeju,Real Estate,32977943,2019-11-01
+2019,11,Jeju,,5885873,2019-11-01
+2019,11,Jeju,"Water, Sewerage, Waste Management, and Remediation Activities",12772181,2019-11-01
+2019,11,Jeju,Accommodation and Food Services,24768246,2019-11-01
+2019,11,Jeju,,5788424,2019-11-01
+2019,11,Jeju,,2639100,2019-11-01
+2019,11,Jeju,"Professional, Scientific, and Technical Services",1239933,2019-11-01
+2019,11,Jeju,,4761596,2019-11-01
+2019,11,Jeju,Construction,2343869,2019-11-01
+2019,11,Jeju,"Associations and Organizations, Repair, and Other Personal Services",5390658,2019-11-01
+2019,11,Jeju,,455036,2019-11-01
+2019,11,Jeju,Manufacturing,17839444,2019-11-01
+2019,11,Jeju,,421,2019-11-01
+2019,12,Jeju,Health and Social Welfare Services,5750994,2019-12-01
+2019,12,Jeju,Mining,317940,2019-12-01
+2019,12,Jeju,Education Services,6893256,2019-12-01
+2019,12,Jeju,International and Foreign Organizations,16993,2019-12-01
+2019,12,Jeju,Finance and Insurance,838616,2019-12-01
+2019,12,Jeju,"Agriculture, Forestry, and Fishing",37850824,2019-12-01
+2019,12,Jeju,Wholesale and Retail Trade,15589968,2019-12-01
+2019,12,Jeju,Real Estate,36653677,2019-12-01
+2019,12,Jeju,,6513947,2019-12-01
+2019,12,Jeju,"Water, Sewerage, Waste Management, and Remediation Activities",12686036,2019-12-01
+2019,12,Jeju,Accommodation and Food Services,27659519,2019-12-01
+2019,12,Jeju,,6134854,2019-12-01
+2019,12,Jeju,,5727514,2019-12-01
+2019,12,Jeju,,3097298,2019-12-01
+2019,12,Jeju,"Professional, Scientific, and Technical Services",946742,2019-12-01
+2019,12,Jeju,,4763023,2019-12-01
+2019,12,Jeju,Manufacturing,15600596,2019-12-01
+2019,12,Jeju,,531814,2019-12-01
+2019,12,Jeju,Construction,2357702,2019-12-01
+2019,12,Jeju,"Associations and Organizations, Repair, and Other Personal Services",6218226,2019-12-01
+2019,12,Jeju,,447,2019-12-01
+2020,1,Jeju,Wholesale and Retail Trade,16573906,2020-01-01
+2020,1,Jeju,"Agriculture, Forestry, and Fishing",40276678,2020-01-01
+2020,1,Jeju,Mining,257719,2020-01-01
+2020,1,Jeju,International and Foreign Organizations,21451,2020-01-01
+2020,1,Jeju,Education Services,6799848,2020-01-01
+2020,1,Jeju,Health and Social Welfare Services,6343114,2020-01-01
+2020,1,Jeju,Finance and Insurance,946949,2020-01-01
+2020,1,Jeju,Real Estate,41618825,2020-01-01
+2020,1,Jeju,,5882589,2020-01-01
+2020,1,Jeju,"Water, Sewerage, Waste Management, and Remediation Activities",13383862,2020-01-01
+2020,1,Jeju,Accommodation and Food Services,31044902,2020-01-01
+2020,1,Jeju,,6365338,2020-01-01
+2020,1,Jeju,,3604460,2020-01-01
+2020,1,Jeju,"Professional, Scientific, and Technical Services",1036198,2020-01-01
+2020,1,Jeju,,4919892,2020-01-01
+2020,1,Jeju,Manufacturing,15015682,2020-01-01
+2020,1,Jeju,,7170543,2020-01-01
+2020,1,Jeju,,605280,2020-01-01
+2020,1,Jeju,Construction,2445637,2020-01-01
+2020,1,Jeju,"Associations and Organizations, Repair, and Other Personal Services",6906440,2020-01-01
+2020,1,Jeju,,511,2020-01-01
+2020,2,Jeju,Wholesale and Retail Trade,16016502,2020-02-01
+2020,2,Jeju,"Agriculture, Forestry, and Fishing",41293636,2020-02-01
+2020,2,Jeju,Finance and Insurance,958239,2020-02-01
+2020,2,Jeju,,7163239,2020-02-01
+2020,2,Jeju,Education Services,5619949,2020-02-01
+2020,2,Jeju,Mining,155134,2020-02-01
+2020,2,Jeju,Health and Social Welfare Services,6264588,2020-02-01
+2020,2,Jeju,International and Foreign Organizations,21859,2020-02-01
+2020,2,Jeju,Real Estate,41079848,2020-02-01
+2020,2,Jeju,,6070890,2020-02-01
+2020,2,Jeju,"Water, Sewerage, Waste Management, and Remediation Activities",13192317,2020-02-01
+2020,2,Jeju,Accommodation and Food Services,27636578,2020-02-01
+2020,2,Jeju,,5420328,2020-02-01
+2020,2,Jeju,,3235484,2020-02-01
+2020,2,Jeju,"Professional, Scientific, and Technical Services",1012172,2020-02-01
+2020,2,Jeju,,4808088,2020-02-01
+2020,2,Jeju,Manufacturing,16615545,2020-02-01
+2020,2,Jeju,Construction,2467165,2020-02-01
+2020,2,Jeju,,576000,2020-02-01
+2020,2,Jeju,"Associations and Organizations, Repair, and Other Personal Services",6783765,2020-02-01
+2020,2,Jeju,,534,2020-02-01
+2020,3,Jeju,Health and Social Welfare Services,5762269,2020-03-01
+2020,3,Jeju,Mining,150549,2020-03-01
+2020,3,Jeju,Education Services,5032730,2020-03-01
+2020,3,Jeju,International and Foreign Organizations,18501,2020-03-01
+2020,3,Jeju,Finance and Insurance,852648,2020-03-01
+2020,3,Jeju,"Agriculture, Forestry, and Fishing",38703535,2020-03-01
+2020,3,Jeju,Wholesale and Retail Trade,14369701,2020-03-01
+2020,3,Jeju,Real Estate,35866409,2020-03-01
+2020,3,Jeju,,6552522,2020-03-01
+2020,3,Jeju,"Water, Sewerage, Waste Management, and Remediation Activities",13041179,2020-03-01
+2020,3,Jeju,Accommodation and Food Services,22446266,2020-03-01
+2020,3,Jeju,,5234940,2020-03-01
+2020,3,Jeju,,5121778,2020-03-01
+2020,3,Jeju,,3709120,2020-03-01
+2020,3,Jeju,"Professional, Scientific, and Technical Services",831673,2020-03-01
+2020,3,Jeju,,4650948,2020-03-01
+2020,3,Jeju,Manufacturing,17193502,2020-03-01
+2020,3,Jeju,,484060,2020-03-01
+2020,3,Jeju,Construction,2545852,2020-03-01
+2020,3,Jeju,"Associations and Organizations, Repair, and Other Personal Services",5818627,2020-03-01
+2020,3,Jeju,,517,2020-03-01
+2020,4,Jeju,Health and Social Welfare Services,5274535,2020-04-01
+2020,4,Jeju,Wholesale and Retail Trade,14524305,2020-04-01
+2020,4,Jeju,"Agriculture, Forestry, and Fishing",40282965,2020-04-01
+2020,4,Jeju,Mining,209762,2020-04-01
+2020,4,Jeju,Education Services,4672221,2020-04-01
+2020,4,Jeju,Real Estate,34702123,2020-04-01
+2020,4,Jeju,International and Foreign Organizations,13299,2020-04-01
+2020,4,Jeju,,423144,2020-04-01
+2020,4,Jeju,,4852986,2020-04-01
+2020,4,Jeju,Accommodation and Food Services,20625144,2020-04-01
+2020,4,Jeju,,5024099,2020-04-01
+2020,4,Jeju,,6162810,2020-04-01
+2020,4,Jeju,,3275251,2020-04-01
+2020,4,Jeju,"Professional, Scientific, and Technical Services",732153,2020-04-01
+2020,4,Jeju,,4695212,2020-04-01
+2020,4,Jeju,Manufacturing,17623171,2020-04-01
+2020,4,Jeju,"Associations and Organizations, Repair, and Other Personal Services",5713117,2020-04-01
+2020,4,Jeju,"Water, Sewerage, Waste Management, and Remediation Activities",13097202,2020-04-01
+2020,4,Jeju,Construction,2695184,2020-04-01
+2020,4,Jeju,Finance and Insurance,807971,2020-04-01
+2020,4,Jeju,,520,2020-04-01
+2020,5,Jeju,Wholesale and Retail Trade,14474689,2020-05-01
+2020,5,Jeju,"Agriculture, Forestry, and Fishing",37414794,2020-05-01
+2020,5,Jeju,Finance and Insurance,715397,2020-05-01
+2020,5,Jeju,,5764231,2020-05-01
+2020,5,Jeju,Education Services,3861996,2020-05-01
+2020,5,Jeju,Mining,137890,2020-05-01
+2020,5,Jeju,Health and Social Welfare Services,4696436,2020-05-01
+2020,5,Jeju,International and Foreign Organizations,7860,2020-05-01
+2020,5,Jeju,Real Estate,33054684,2020-05-01
+2020,5,Jeju,,4824369,2020-05-01
+2020,5,Jeju,"Water, Sewerage, Waste Management, and Remediation Activities",13292014,2020-05-01
+2020,5,Jeju,Accommodation and Food Services,20401939,2020-05-01
+2020,5,Jeju,,4887351,2020-05-01
+2020,5,Jeju,,3327147,2020-05-01
+2020,5,Jeju,"Professional, Scientific, and Technical Services",649134,2020-05-01
+2020,5,Jeju,,4692916,2020-05-01
+2020,5,Jeju,Manufacturing,17114732,2020-05-01
+2020,5,Jeju,Construction,2375790,2020-05-01
+2020,5,Jeju,,395602,2020-05-01
+2020,5,Jeju,"Associations and Organizations, Repair, and Other Personal Services",5133932,2020-05-01
+2020,5,Jeju,,506,2020-05-01
+2020,6,Jeju,Wholesale and Retail Trade,16199505,2020-06-01
+2020,6,Jeju,"Agriculture, Forestry, and Fishing",38163511,2020-06-01
+2020,6,Jeju,Finance and Insurance,810961,2020-06-01
+2020,6,Jeju,,6153866,2020-06-01
+2020,6,Jeju,Education Services,4680437,2020-06-01
+2020,6,Jeju,Mining,98531,2020-06-01
+2020,6,Jeju,Health and Social Welfare Services,4931882,2020-06-01
+2020,6,Jeju,International and Foreign Organizations,6635,2020-06-01
+2020,6,Jeju,Real Estate,37046490,2020-06-01
+2020,6,Jeju,,5284240,2020-06-01
+2020,6,Jeju,"Water, Sewerage, Waste Management, and Remediation Activities",13414870,2020-06-01
+2020,6,Jeju,Accommodation and Food Services,22264387,2020-06-01
+2020,6,Jeju,,5741290,2020-06-01
+2020,6,Jeju,,3373506,2020-06-01
+2020,6,Jeju,"Professional, Scientific, and Technical Services",706054,2020-06-01
+2020,6,Jeju,,4970033,2020-06-01
+2020,6,Jeju,Construction,2651259,2020-06-01
+2020,6,Jeju,"Associations and Organizations, Repair, and Other Personal Services",5077963,2020-06-01
+2020,6,Jeju,,431152,2020-06-01
+2020,6,Jeju,Manufacturing,18691427,2020-06-01
+2020,6,Jeju,,494,2020-06-01
+2020,7,Jeju,Health and Social Welfare Services,5387559,2020-07-01
+2020,7,Jeju,Mining,203274,2020-07-01
+2020,7,Jeju,Education Services,6153688,2020-07-01
+2020,7,Jeju,International and Foreign Organizations,7805,2020-07-01
+2020,7,Jeju,Finance and Insurance,895870,2020-07-01
+2020,7,Jeju,"Agriculture, Forestry, and Fishing",37104270,2020-07-01
+2020,7,Jeju,Wholesale and Retail Trade,17138051,2020-07-01
+2020,7,Jeju,Real Estate,41215868,2020-07-01
+2020,7,Jeju,,6663479,2020-07-01
+2020,7,Jeju,"Water, Sewerage, Waste Management, and Remediation Activities",13398076,2020-07-01
+2020,7,Jeju,Accommodation and Food Services,24406356,2020-07-01
+2020,7,Jeju,,5595839,2020-07-01
+2020,7,Jeju,,6405596,2020-07-01
+2020,7,Jeju,,3281509,2020-07-01
+2020,7,Jeju,"Professional, Scientific, and Technical Services",799803,2020-07-01
+2020,7,Jeju,,5161545,2020-07-01
+2020,7,Jeju,Manufacturing,19299411,2020-07-01
+2020,7,Jeju,,457940,2020-07-01
+2020,7,Jeju,Construction,2791015,2020-07-01
+2020,7,Jeju,"Associations and Organizations, Repair, and Other Personal Services",4994974,2020-07-01
+2020,7,Jeju,,511,2020-07-01
+2020,8,Jeju,Real Estate,52563004,2020-08-01
+2020,8,Jeju,Mining,149220,2020-08-01
+2020,8,Jeju,Education Services,7706155,2020-08-01
+2020,8,Jeju,Finance and Insurance,1075772,2020-08-01
+2020,8,Jeju,"Agriculture, Forestry, and Fishing",41794471,2020-08-01
+2020,8,Jeju,Wholesale and Retail Trade,20720903,2020-08-01
+2020,8,Jeju,Health and Social Welfare Services,6454116,2020-08-01
+2020,8,Jeju,,567755,2020-08-01
+2020,8,Jeju,,3565908,2020-08-01
+2020,8,Jeju,Accommodation and Food Services,33632019,2020-08-01
+2020,8,Jeju,,7384112,2020-08-01
+2020,8,Jeju,,7370081,2020-08-01
+2020,8,Jeju,,7402292,2020-08-01
+2020,8,Jeju,"Professional, Scientific, and Technical Services",967738,2020-08-01
+2020,8,Jeju,,5522731,2020-08-01
+2020,8,Jeju,Manufacturing,20167845,2020-08-01
+2020,8,Jeju,"Associations and Organizations, Repair, and Other Personal Services",5385468,2020-08-01
+2020,8,Jeju,"Water, Sewerage, Waste Management, and Remediation Activities",14032760,2020-08-01
+2020,8,Jeju,Construction,2331491,2020-08-01
+2020,8,Jeju,International and Foreign Organizations,10107,2020-08-01
+2020,8,Jeju,,817,2020-08-01
+2020,9,Jeju,Mining,214225,2020-09-01
+2020,9,Jeju,Health and Social Welfare Services,5622087,2020-09-01
+2020,9,Jeju,Education Services,6001588,2020-09-01
+2020,9,Jeju,International and Foreign Organizations,11168,2020-09-01
+2020,9,Jeju,"Associations and Organizations, Repair, and Other Personal Services",5206291,2020-09-01
+2020,9,Jeju,"Agriculture, Forestry, and Fishing",41455644,2020-09-01
+2020,9,Jeju,Wholesale and Retail Trade,19787143,2020-09-01
+2020,9,Jeju,Real Estate,50512068,2020-09-01
+2020,9,Jeju,,6503090,2020-09-01
+2020,9,Jeju,"Water, Sewerage, Waste Management, and Remediation Activities",13804262,2020-09-01
+2020,9,Jeju,Accommodation and Food Services,28510386,2020-09-01
+2020,9,Jeju,,5794122,2020-09-01
+2020,9,Jeju,,3526029,2020-09-01
+2020,9,Jeju,"Professional, Scientific, and Technical Services",928439,2020-09-01
+2020,9,Jeju,,5280747,2020-09-01
+2020,9,Jeju,Manufacturing,19511654,2020-09-01
+2020,9,Jeju,,7269439,2020-09-01
+2020,9,Jeju,,496749,2020-09-01
+2020,9,Jeju,Construction,2844858,2020-09-01
+2020,9,Jeju,Finance and Insurance,1039016,2020-09-01
+2020,9,Jeju,,711,2020-09-01
+2020,10,Jeju,Health and Social Welfare Services,4434879,2020-10-01
+2020,10,Jeju,Wholesale and Retail Trade,15330126,2020-10-01
+2020,10,Jeju,"Agriculture, Forestry, and Fishing",36557579,2020-10-01
+2020,10,Jeju,Mining,319787,2020-10-01
+2020,10,Jeju,Education Services,4741825,2020-10-01
+2020,10,Jeju,Real Estate,36659839,2020-10-01
+2020,10,Jeju,International and Foreign Organizations,6995,2020-10-01
+2020,10,Jeju,,381042,2020-10-01
+2020,10,Jeju,,5247816,2020-10-01
+2020,10,Jeju,Accommodation and Food Services,21277521,2020-10-01
+2020,10,Jeju,,5345653,2020-10-01
+2020,10,Jeju,,3257558,2020-10-01
+2020,10,Jeju,,3384215,2020-10-01
+2020,10,Jeju,"Professional, Scientific, and Technical Services",773190,2020-10-01
+2020,10,Jeju,,4951050,2020-10-01
+2020,10,Jeju,Manufacturing,18346158,2020-10-01
+2020,10,Jeju,"Associations and Organizations, Repair, and Other Personal Services",4574645,2020-10-01
+2020,10,Jeju,"Water, Sewerage, Waste Management, and Remediation Activities",18603448,2020-10-01
+2020,10,Jeju,Construction,489624,2020-10-01
+2020,10,Jeju,Finance and Insurance,706631,2020-10-01
+2020,10,Jeju,,442,2020-10-01
+2020,11,Jeju,Wholesale and Retail Trade,14956098,2020-11-01
+2020,11,Jeju,"Agriculture, Forestry, and Fishing",38210064,2020-11-01
+2020,11,Jeju,Finance and Insurance,704275,2020-11-01
+2020,11,Jeju,,3475473,2020-11-01
+2020,11,Jeju,Education Services,5614657,2020-11-01
+2020,11,Jeju,Mining,399187,2020-11-01
+2020,11,Jeju,Health and Social Welfare Services,4622386,2020-11-01
+2020,11,Jeju,International and Foreign Organizations,12498,2020-11-01
+2020,11,Jeju,Real Estate,36451069,2020-11-01
+2020,11,Jeju,,5351550,2020-11-01
+2020,11,Jeju,"Water, Sewerage, Waste Management, and Remediation Activities",18880733,2020-11-01
+2020,11,Jeju,Accommodation and Food Services,23224940,2020-11-01
+2020,11,Jeju,,5323301,2020-11-01
+2020,11,Jeju,,4330369,2020-11-01
+2020,11,Jeju,"Professional, Scientific, and Technical Services",767884,2020-11-01
+2020,11,Jeju,,5002224,2020-11-01
+2020,11,Jeju,Manufacturing,19540937,2020-11-01
+2020,11,Jeju,Construction,523509,2020-11-01
+2020,11,Jeju,,416932,2020-11-01
+2020,11,Jeju,"Associations and Organizations, Repair, and Other Personal Services",5219279,2020-11-01
+2020,11,Jeju,,418,2020-11-01
+2020,12,Jeju,Health and Social Welfare Services,5977594,2020-12-01
+2020,12,Jeju,Wholesale and Retail Trade,15035307,2020-12-01
+2020,12,Jeju,"Agriculture, Forestry, and Fishing",38451539,2020-12-01
+2020,12,Jeju,Mining,371139,2020-12-01
+2020,12,Jeju,Education Services,7376385,2020-12-01
+2020,12,Jeju,Real Estate,42624910,2020-12-01
+2020,12,Jeju,Finance and Insurance,808065,2020-12-01
+2020,12,Jeju,,490366,2020-12-01
+2020,12,Jeju,,5425792,2020-12-01
+2020,12,Jeju,Accommodation and Food Services,25100767,2020-12-01
+2020,12,Jeju,,5797716,2020-12-01
+2020,12,Jeju,,4168089,2020-12-01
+2020,12,Jeju,,3084986,2020-12-01
+2020,12,Jeju,"Professional, Scientific, and Technical Services",865510,2020-12-01
+2020,12,Jeju,,5041595,2020-12-01
+2020,12,Jeju,Manufacturing,19779691,2020-12-01
+2020,12,Jeju,"Associations and Organizations, Repair, and Other Personal Services",5662643,2020-12-01
+2020,12,Jeju,"Water, Sewerage, Waste Management, and Remediation Activities",18951242,2020-12-01
+2020,12,Jeju,Construction,612521,2020-12-01
+2020,12,Jeju,International and Foreign Organizations,16726,2020-12-01
+2020,12,Jeju,,463,2020-12-01
+2021,1,Jeju,Wholesale and Retail Trade,15333468,2021-01-01
+2021,1,Jeju,"Agriculture, Forestry, and Fishing",42715903,2021-01-01
+2021,1,Jeju,Mining,250457,2021-01-01
+2021,1,Jeju,International and Foreign Organizations,21380,2021-01-01
+2021,1,Jeju,Education Services,7523208,2021-01-01
+2021,1,Jeju,Health and Social Welfare Services,6745608,2021-01-01
+2021,1,Jeju,Finance and Insurance,977031,2021-01-01
+2021,1,Jeju,Real Estate,45849722,2021-01-01
+2021,1,Jeju,,5404935,2021-01-01
+2021,1,Jeju,"Water, Sewerage, Waste Management, and Remediation Activities",18988900,2021-01-01
+2021,1,Jeju,Accommodation and Food Services,26047636,2021-01-01
+2021,1,Jeju,,5688896,2021-01-01
+2021,1,Jeju,,3712056,2021-01-01
+2021,1,Jeju,"Professional, Scientific, and Technical Services",974922,2021-01-01
+2021,1,Jeju,,5217694,2021-01-01
+2021,1,Jeju,Manufacturing,18401282,2021-01-01
+2021,1,Jeju,,5086631,2021-01-01
+2021,1,Jeju,,535573,2021-01-01
+2021,1,Jeju,"Associations and Organizations, Repair, and Other Personal Services",4208968,2021-01-01
+2021,1,Jeju,Construction,632686,2021-01-01
+2021,1,Jeju,,534,2021-01-01
+2021,2,Jeju,Wholesale and Retail Trade,15144173,2021-02-01
+2021,2,Jeju,"Agriculture, Forestry, and Fishing",42681708,2021-02-01
+2021,2,Jeju,Finance and Insurance,903379,2021-02-01
+2021,2,Jeju,,4762498,2021-02-01
+2021,2,Jeju,Education Services,5701911,2021-02-01
+2021,2,Jeju,Mining,365931,2021-02-01
+2021,2,Jeju,Health and Social Welfare Services,6334052,2021-02-01
+2021,2,Jeju,International and Foreign Organizations,21399,2021-02-01
+2021,2,Jeju,Real Estate,44317211,2021-02-01
+2021,2,Jeju,,5340091,2021-02-01
+2021,2,Jeju,"Water, Sewerage, Waste Management, and Remediation Activities",18102198,2021-02-01
+2021,2,Jeju,Accommodation and Food Services,24796470,2021-02-01
+2021,2,Jeju,,5073418,2021-02-01
+2021,2,Jeju,,4291110,2021-02-01
+2021,2,Jeju,"Professional, Scientific, and Technical Services",883968,2021-02-01
+2021,2,Jeju,,4992454,2021-02-01
+2021,2,Jeju,Manufacturing,18083271,2021-02-01
+2021,2,Jeju,Construction,614366,2021-02-01
+2021,2,Jeju,,489334,2021-02-01
+2021,2,Jeju,"Associations and Organizations, Repair, and Other Personal Services",5372905,2021-02-01
+2021,2,Jeju,,553,2021-02-01
+2021,3,Jeju,Health and Social Welfare Services,5551871,2021-03-01
+2021,3,Jeju,Wholesale and Retail Trade,13758108,2021-03-01
+2021,3,Jeju,"Agriculture, Forestry, and Fishing",38221768,2021-03-01
+2021,3,Jeju,Mining,313624,2021-03-01
+2021,3,Jeju,International and Foreign Organizations,14264,2021-03-01
+2021,3,Jeju,Education Services,5882935,2021-03-01
+2021,3,Jeju,Real Estate,39298016,2021-03-01
+2021,3,Jeju,Finance and Insurance,750790,2021-03-01
+2021,3,Jeju,,431693,2021-03-01
+2021,3,Jeju,"Associations and Organizations, Repair, and Other Personal Services",5052627,2021-03-01
+2021,3,Jeju,Accommodation and Food Services,23004718,2021-03-01
+2021,3,Jeju,,5136999,2021-03-01
+2021,3,Jeju,,4929565,2021-03-01
+2021,3,Jeju,,3255730,2021-03-01
+2021,3,Jeju,"Professional, Scientific, and Technical Services",775998,2021-03-01
+2021,3,Jeju,,4806135,2021-03-01
+2021,3,Jeju,Manufacturing,18478721,2021-03-01
+2021,3,Jeju,,4072194,2021-03-01
+2021,3,Jeju,"Water, Sewerage, Waste Management, and Remediation Activities",18166240,2021-03-01
+2021,3,Jeju,Construction,526098,2021-03-01
+2021,3,Jeju,,436,2021-03-01
+2021,4,Jeju,Wholesale and Retail Trade,14832418,2021-04-01
+2021,4,Jeju,"Agriculture, Forestry, and Fishing",40019123,2021-04-01
+2021,4,Jeju,Mining,370025,2021-04-01
+2021,4,Jeju,International and Foreign Organizations,12138,2021-04-01
+2021,4,Jeju,Education Services,5907494,2021-04-01
+2021,4,Jeju,Health and Social Welfare Services,5158316,2021-04-01
+2021,4,Jeju,Finance and Insurance,737104,2021-04-01
+2021,4,Jeju,Real Estate,40671953,2021-04-01
+2021,4,Jeju,,4944774,2021-04-01
+2021,4,Jeju,"Water, Sewerage, Waste Management, and Remediation Activities",18937465,2021-04-01
+2021,4,Jeju,Accommodation and Food Services,23718006,2021-04-01
+2021,4,Jeju,,5411090,2021-04-01
+2021,4,Jeju,,3307380,2021-04-01
+2021,4,Jeju,"Professional, Scientific, and Technical Services",734512,2021-04-01
+2021,4,Jeju,,5095354,2021-04-01
+2021,4,Jeju,Manufacturing,19384731,2021-04-01
+2021,4,Jeju,,3910557,2021-04-01
+2021,4,Jeju,,404320,2021-04-01
+2021,4,Jeju,Construction,447028,2021-04-01
+2021,4,Jeju,"Associations and Organizations, Repair, and Other Personal Services",5281013,2021-04-01
+2021,4,Jeju,,464,2021-04-01
+2021,5,Jeju,Wholesale and Retail Trade,14768816,2021-05-01
+2021,5,Jeju,"Agriculture, Forestry, and Fishing",38173285,2021-05-01
+2021,5,Jeju,Finance and Insurance,681060,2021-05-01
+2021,5,Jeju,,3514511,2021-05-01
+2021,5,Jeju,Education Services,4689508,2021-05-01
+2021,5,Jeju,Mining,341542,2021-05-01
+2021,5,Jeju,Health and Social Welfare Services,4642723,2021-05-01
+2021,5,Jeju,International and Foreign Organizations,6925,2021-05-01
+2021,5,Jeju,Real Estate,39519736,2021-05-01
+2021,5,Jeju,,5346767,2021-05-01
+2021,5,Jeju,"Water, Sewerage, Waste Management, and Remediation Activities",18927210,2021-05-01
+2021,5,Jeju,Accommodation and Food Services,22795098,2021-05-01
+2021,5,Jeju,,4946312,2021-05-01
+2021,5,Jeju,,5206006,2021-05-01
+2021,5,Jeju,"Professional, Scientific, and Technical Services",692606,2021-05-01
+2021,5,Jeju,,5098686,2021-05-01
+2021,5,Jeju,Manufacturing,19133384,2021-05-01
+2021,5,Jeju,Construction,329053,2021-05-01
+2021,5,Jeju,,368079,2021-05-01
+2021,5,Jeju,"Associations and Organizations, Repair, and Other Personal Services",4635487,2021-05-01
+2021,5,Jeju,,467,2021-05-01
+2021,6,Jeju,Health and Social Welfare Services,5005055,2021-06-01
+2021,6,Jeju,Mining,314663,2021-06-01
+2021,6,Jeju,Education Services,5639889,2021-06-01
+2021,6,Jeju,International and Foreign Organizations,6826,2021-06-01
+2021,6,Jeju,Finance and Insurance,799774,2021-06-01
+2021,6,Jeju,"Agriculture, Forestry, and Fishing",39233291,2021-06-01
+2021,6,Jeju,Wholesale and Retail Trade,16635099,2021-06-01
+2021,6,Jeju,Real Estate,44276940,2021-06-01
+2021,6,Jeju,,3803805,2021-06-01
+2021,6,Jeju,"Water, Sewerage, Waste Management, and Remediation Activities",18919504,2021-06-01
+2021,6,Jeju,Accommodation and Food Services,24793528,2021-06-01
+2021,6,Jeju,,6010048,2021-06-01
+2021,6,Jeju,,6052992,2021-06-01
+2021,6,Jeju,,3507510,2021-06-01
+2021,6,Jeju,"Professional, Scientific, and Technical Services",751244,2021-06-01
+2021,6,Jeju,,5459442,2021-06-01
+2021,6,Jeju,Manufacturing,20839899,2021-06-01
+2021,6,Jeju,,425684,2021-06-01
+2021,6,Jeju,Construction,349750,2021-06-01
+2021,6,Jeju,"Associations and Organizations, Repair, and Other Personal Services",4416971,2021-06-01
+2021,6,Jeju,,438,2021-06-01
+2021,7,Jeju,Health and Social Welfare Services,6068266,2021-07-01
+2021,7,Jeju,Wholesale and Retail Trade,19024654,2021-07-01
+2021,7,Jeju,"Agriculture, Forestry, and Fishing",41048280,2021-07-01
+2021,7,Jeju,Mining,285064,2021-07-01
+2021,7,Jeju,Education Services,7390233,2021-07-01
+2021,7,Jeju,Real Estate,52734175,2021-07-01
+2021,7,Jeju,International and Foreign Organizations,9278,2021-07-01
+2021,7,Jeju,,512406,2021-07-01
+2021,7,Jeju,,7134329,2021-07-01
+2021,7,Jeju,Accommodation and Food Services,30713636,2021-07-01
+2021,7,Jeju,,7251415,2021-07-01
+2021,7,Jeju,,4436421,2021-07-01
+2021,7,Jeju,,4181917,2021-07-01
+2021,7,Jeju,"Professional, Scientific, and Technical Services",905409,2021-07-01
+2021,7,Jeju,,5714526,2021-07-01
+2021,7,Jeju,Manufacturing,21382308,2021-07-01
+2021,7,Jeju,"Associations and Organizations, Repair, and Other Personal Services",4695155,2021-07-01
+2021,7,Jeju,"Water, Sewerage, Waste Management, and Remediation Activities",19577545,2021-07-01
+2021,7,Jeju,Construction,409772,2021-07-01
+2021,7,Jeju,Finance and Insurance,951094,2021-07-01
+2021,7,Jeju,,597,2021-07-01
+2021,8,Jeju,Wholesale and Retail Trade,20732514,2021-08-01
+2021,8,Jeju,,45272815,2021-08-01
+2021,8,Jeju,Finance and Insurance,1083713,2021-08-01
+2021,8,Jeju,,4858889,2021-08-01
+2021,8,Jeju,Education Services,6156143,2021-08-01
+2021,8,Jeju,Mining,247663,2021-08-01
+2021,8,Jeju,Health and Social Welfare Services,6448487,2021-08-01
+2021,8,Jeju,International and Foreign Organizations,11615,2021-08-01
+2021,8,Jeju,,58798380,2021-08-01
+2021,8,Jeju,Transportation,7459985,2021-08-01
+2021,8,Jeju,Accommodation and Food Services,34194977,2021-08-01
+2021,8,Jeju,,7210744,2021-08-01
+2021,8,Jeju,,14699830,2021-08-01
+2021,8,Jeju,,974908,2021-08-01
+2021,8,Jeju,Manufacturing,21949030,2021-08-01
+2021,8,Jeju,,5874936,2021-08-01
+2021,8,Jeju,,9955127,2021-08-01
+2021,8,Jeju,Construction,497514,2021-08-01
+2021,8,Jeju,,333535,2021-08-01
+2021,8,Jeju,,4833560,2021-08-01
+2021,8,Jeju,,710,2021-08-01
+2021,9,Jeju,Wholesale and Retail Trade,19109448,2021-09-01
+2021,9,Jeju,"Agriculture, Forestry, and Fishing",43150782,2021-09-01
+2021,9,Jeju,Finance and Insurance,993653,2021-09-01
+2021,9,Jeju,"Public Administration, Defense, and Social Security",4449635,2021-09-01
+2021,9,Jeju,Education Services,6993140,2021-09-01
+2021,9,Jeju,Mining,306373,2021-09-01
+2021,9,Jeju,Health and Social Welfare Services,5677971,2021-09-01
+2021,9,Jeju,International and Foreign Organizations,10241,2021-09-01
+2021,9,Jeju,,52855061,2021-09-01
+2021,9,Jeju,Transportation,6921810,2021-09-01
+2021,9,Jeju,Accommodation and Food Services,28796501,2021-09-01
+2021,9,Jeju,,5972325,2021-09-01
+2021,9,Jeju,,13909014,2021-09-01
+2021,9,Jeju,"Professional, Scientific, and Technical Services",853228,2021-09-01
+2021,9,Jeju,Manufacturing,20171610,2021-09-01
+2021,9,Jeju,,5658051,2021-09-01
+2021,9,Jeju,Construction,487255,2021-09-01
+2021,9,Jeju,,4747984,2021-09-01
+2021,9,Jeju,,279506,2021-09-01
+2021,9,Jeju,,9350587,2021-09-01
+2021,9,Jeju,,646,2021-09-01
+2021,10,Jeju,Health and Social Welfare Services,4911336,2021-10-01
+2021,10,Jeju,Mining,261317,2021-10-01
+2021,10,Jeju,Education Services,6182883,2021-10-01
+2021,10,Jeju,International and Foreign Organizations,7643,2021-10-01
+2021,10,Jeju,Finance and Insurance,816318,2021-10-01
+2021,10,Jeju,"Agriculture, Forestry, and Fishing",39331470,2021-10-01
+2021,10,Jeju,Wholesale and Retail Trade,16967837,2021-10-01
+2021,10,Jeju,,46598505,2021-10-01
+2021,10,Jeju,"Public Administration, Defense, and Social Security",3902431,2021-10-01
+2021,10,Jeju,Accommodation and Food Services,25690098,2021-10-01
+2021,10,Jeju,,6325019,2021-10-01
+2021,10,Jeju,Transportation,6285515,2021-10-01
+2021,10,Jeju,,14482835,2021-10-01
+2021,10,Jeju,"Professional, Scientific, and Technical Services",659861,2021-10-01
+2021,10,Jeju,Manufacturing,19072497,2021-10-01
+2021,10,Jeju,,5458870,2021-10-01
+2021,10,Jeju,,9381543,2021-10-01
+2021,10,Jeju,,256092,2021-10-01
+2021,10,Jeju,Construction,426800,2021-10-01
+2021,10,Jeju,,4539483,2021-10-01
+2021,10,Jeju,,489,2021-10-01
+2021,11,Jeju,,43928725,2021-11-01
+2021,11,Jeju,Mining,323312,2021-11-01
+2021,11,Jeju,Education Services,6131496,2021-11-01
+2021,11,Jeju,Finance and Insurance,740376,2021-11-01
+2021,11,Jeju,"Agriculture, Forestry, and Fishing",39972875,2021-11-01
+2021,11,Jeju,Wholesale and Retail Trade,15356590,2021-11-01
+2021,11,Jeju,Health and Social Welfare Services,4989759,2021-11-01
+2021,11,Jeju,,264638,2021-11-01
+2021,11,Jeju,"Professional, Scientific, and Technical Services",706275,2021-11-01
+2021,11,Jeju,,5974040,2021-11-01
+2021,11,Jeju,Transportation,5623571,2021-11-01
+2021,11,Jeju,,14465014,2021-11-01
+2021,11,Jeju,"Public Administration, Defense, and Social Security",3795969,2021-11-01
+2021,11,Jeju,Manufacturing,19660589,2021-11-01
+2021,11,Jeju,,5345880,2021-11-01
+2021,11,Jeju,,8964923,2021-11-01
+2021,11,Jeju,,5045368,2021-11-01
+2021,11,Jeju,Accommodation and Food Services,24996011,2021-11-01
+2021,11,Jeju,Construction,419158,2021-11-01
+2021,11,Jeju,International and Foreign Organizations,10328,2021-11-01
+2021,11,Jeju,,506,2021-11-01
+2021,12,Jeju,Mining,346748,2021-12-01
+2021,12,Jeju,Health and Social Welfare Services,5977712,2021-12-01
+2021,12,Jeju,Education Services,7450625,2021-12-01
+2021,12,Jeju,International and Foreign Organizations,17967,2021-12-01
+2021,12,Jeju,,5504265,2021-12-01
+2021,12,Jeju,,39921153,2021-12-01
+2021,12,Jeju,Wholesale and Retail Trade,15042903,2021-12-01
+2021,12,Jeju,,46242643,2021-12-01
+2021,12,Jeju,,14115282,2021-12-01
+2021,12,Jeju,Accommodation and Food Services,27098961,2021-12-01
+2021,12,Jeju,,6544623,2021-12-01
+2021,12,Jeju,Transportation,5802242,2021-12-01
+2021,12,Jeju,,842554,2021-12-01
+2021,12,Jeju,Manufacturing,20367279,2021-12-01
+2021,12,Jeju,,5270335,2021-12-01
+2021,12,Jeju,,9556426,2021-12-01
+2021,12,Jeju,,4365028,2021-12-01
+2021,12,Jeju,,314836,2021-12-01
+2021,12,Jeju,Construction,519744,2021-12-01
+2021,12,Jeju,Finance and Insurance,794360,2021-12-01
+2021,12,Jeju,,546,2021-12-01
+2022,1,Jeju,Health and Social Welfare Services,6892582,2022-01-01
+2022,1,Jeju,Wholesale and Retail Trade,16347315,2022-01-01
+2022,1,Jeju,"Agriculture, Forestry, and Fishing",44488412,2022-01-01
+2022,1,Jeju,Mining,306258,2022-01-01
+2022,1,Jeju,Education Services,7763046,2022-01-01
+2022,1,Jeju,,53093607,2022-01-01
+2022,1,Jeju,International and Foreign Organizations,22119,2022-01-01
+2022,1,Jeju,,366030,2022-01-01
+2022,1,Jeju,,14442683,2022-01-01
+2022,1,Jeju,,7089145,2022-01-01
+2022,1,Jeju,Transportation,5693013,2022-01-01
+2022,1,Jeju,"Public Administration, Defense, and Social Security",5212668,2022-01-01
+2022,1,Jeju,"Professional, Scientific, and Technical Services",1003814,2022-01-01
+2022,1,Jeju,Manufacturing,20489906,2022-01-01
+2022,1,Jeju,,5736505,2022-01-01
+2022,1,Jeju,,9651994,2022-01-01
+2022,1,Jeju,,6483114,2022-01-01
+2022,1,Jeju,Accommodation and Food Services,31322015,2022-01-01
+2022,1,Jeju,Construction,632408,2022-01-01
+2022,1,Jeju,Finance and Insurance,972218,2022-01-01
+2022,1,Jeju,,652,2022-01-01
+2022,2,Jeju,Wholesale and Retail Trade,16173035,2022-02-01
+2022,2,Jeju,"Agriculture, Forestry, and Fishing",45828932,2022-02-01
+2022,2,Jeju,Finance and Insurance,963245,2022-02-01
+2022,2,Jeju,"Public Administration, Defense, and Social Security",5308634,2022-02-01
+2022,2,Jeju,Education Services,6424155,2022-02-01
+2022,2,Jeju,Mining,307775,2022-02-01
+2022,2,Jeju,Health and Social Welfare Services,6864535,2022-02-01
+2022,2,Jeju,International and Foreign Organizations,22465,2022-02-01
+2022,2,Jeju,,53155802,2022-02-01
+2022,2,Jeju,Transportation,5443882,2022-02-01
+2022,2,Jeju,Accommodation and Food Services,31483357,2022-02-01
+2022,2,Jeju,,6862488,2022-02-01
+2022,2,Jeju,,13718881,2022-02-01
+2022,2,Jeju,"Professional, Scientific, and Technical Services",1020869,2022-02-01
+2022,2,Jeju,Manufacturing,17473888,2022-02-01
+2022,2,Jeju,,5428157,2022-02-01
+2022,2,Jeju,,8968362,2022-02-01
+2022,2,Jeju,Construction,665180,2022-02-01
+2022,2,Jeju,,356195,2022-02-01
+2022,2,Jeju,,6641075,2022-02-01
+2022,2,Jeju,,637,2022-02-01
+2022,3,Jeju,Health and Social Welfare Services,6107080,2022-03-01
+2022,3,Jeju,Wholesale and Retail Trade,14353411,2022-03-01
+2022,3,Jeju,"Agriculture, Forestry, and Fishing",41905334,2022-03-01
+2022,3,Jeju,Mining,263585,2022-03-01
+2022,3,Jeju,Education Services,6526597,2022-03-01
+2022,3,Jeju,,46541743,2022-03-01
+2022,3,Jeju,International and Foreign Organizations,17610,2022-03-01
+2022,3,Jeju,,317454,2022-03-01
+2022,3,Jeju,,13467345,2022-03-01
+2022,3,Jeju,,6224194,2022-03-01
+2022,3,Jeju,Transportation,5170174,2022-03-01
+2022,3,Jeju,"Public Administration, Defense, and Social Security",4628743,2022-03-01
+2022,3,Jeju,"Professional, Scientific, and Technical Services",934996,2022-03-01
+2022,3,Jeju,Manufacturing,18848651,2022-03-01
+2022,3,Jeju,,5133700,2022-03-01
+2022,3,Jeju,,8831493,2022-03-01
+2022,3,Jeju,,5679049,2022-03-01
+2022,3,Jeju,Accommodation and Food Services,26793326,2022-03-01
+2022,3,Jeju,,512,2022-03-01
+2022,3,Jeju,Finance and Insurance,838128,2022-03-01
+2022,3,Jeju,Construction,621039,2022-03-01
+2022,4,Jeju,Health and Social Welfare Services,5391771,2022-04-01
+2022,4,Jeju,"Public Administration, Defense, and Social Security",4164377,2022-04-01
+2022,4,Jeju,Mining,255309,2022-04-01
+2022,4,Jeju,Education Services,6278588,2022-04-01
+2022,4,Jeju,International and Foreign Organizations,12290,2022-04-01
+2022,4,Jeju,Finance and Insurance,799250,2022-04-01
+2022,4,Jeju,"Agriculture, Forestry, and Fishing",42772973,2022-04-01
+2022,4,Jeju,Wholesale and Retail Trade,14869586,2022-04-01
+2022,4,Jeju,,44727101,2022-04-01
+2022,4,Jeju,Construction,604055,2022-04-01
+2022,4,Jeju,Accommodation and Food Services,24991485,2022-04-01
+2022,4,Jeju,,6100029,2022-04-01
+2022,4,Jeju,Transportation,5235658,2022-04-01
+2022,4,Jeju,,15092077,2022-04-01
+2022,4,Jeju,"Professional, Scientific, and Technical Services",852626,2022-04-01
+2022,4,Jeju,Manufacturing,19745984,2022-04-01
+2022,4,Jeju,,5410740,2022-04-01
+2022,4,Jeju,,9455255,2022-04-01
+2022,4,Jeju,,278245,2022-04-01
+2022,4,Jeju,,5451291,2022-04-01
+2022,4,Jeju,,542,2022-04-01
+2022,5,Jeju,Wholesale and Retail Trade,14963441,2022-05-01
+2022,5,Jeju,"Agriculture, Forestry, and Fishing",39666460,2022-05-01
+2022,5,Jeju,Finance and Insurance,727346,2022-05-01
+2022,5,Jeju,"Public Administration, Defense, and Social Security",3658106,2022-05-01
+2022,5,Jeju,Education Services,5035327,2022-05-01
+2022,5,Jeju,Mining,292162,2022-05-01
+2022,5,Jeju,Health and Social Welfare Services,4661516,2022-05-01
+2022,5,Jeju,International and Foreign Organizations,6836,2022-05-01
+2022,5,Jeju,,42866113,2022-05-01
+2022,5,Jeju,Transportation,5359106,2022-05-01
+2022,5,Jeju,Accommodation and Food Services,23846736,2022-05-01
+2022,5,Jeju,,6359456,2022-05-01
+2022,5,Jeju,,14883230,2022-05-01
+2022,5,Jeju,"Professional, Scientific, and Technical Services",818625,2022-05-01
+2022,5,Jeju,Manufacturing,19247877,2022-05-01
+2022,5,Jeju,,5391643,2022-05-01
+2022,5,Jeju,Construction,515743,2022-05-01
+2022,5,Jeju,,4834066,2022-05-01
+2022,5,Jeju,,257682,2022-05-01
+2022,5,Jeju,,9685607,2022-05-01
+2022,5,Jeju,,478,2022-05-01
+2022,6,Jeju,Health and Social Welfare Services,4966685,2022-06-01
+2022,6,Jeju,Mining,245590,2022-06-01
+2022,6,Jeju,Education Services,5893318,2022-06-01
+2022,6,Jeju,International and Foreign Organizations,6975,2022-06-01
+2022,6,Jeju,Finance and Insurance,820238,2022-06-01
+2022,6,Jeju,"Agriculture, Forestry, and Fishing",40957509,2022-06-01
+2022,6,Jeju,Wholesale and Retail Trade,16662657,2022-06-01
+2022,6,Jeju,,4888355,2022-06-01
+2022,6,Jeju,"Public Administration, Defense, and Social Security",3861953,2022-06-01
+2022,6,Jeju,Accommodation and Food Services,26578185,2022-06-01
+2022,6,Jeju,,6452474,2022-06-01
+2022,6,Jeju,Transportation,6450889,2022-06-01
+2022,6,Jeju,,15429002,2022-06-01
+2022,6,Jeju,"Professional, Scientific, and Technical Services",874234,2022-06-01
+2022,6,Jeju,Manufacturing,20367979,2022-06-01
+2022,6,Jeju,,5595386,2022-06-01
+2022,6,Jeju,,9284247,2022-06-01
+2022,6,Jeju,,280460,2022-06-01
+2022,6,Jeju,Construction,588630,2022-06-01
+2022,6,Jeju,,47442693,2022-06-01
+2022,6,Jeju,,442,2022-06-01
+2022,7,Jeju,Wholesale and Retail Trade,20227962,2022-07-01
+2022,7,Jeju,"Agriculture, Forestry, and Fishing",42224292,2022-07-01
+2022,7,Jeju,Mining,267355,2022-07-01
+2022,7,Jeju,International and Foreign Organizations,10027,2022-07-01
+2022,7,Jeju,Education Services,8310657,2022-07-01
+2022,7,Jeju,Health and Social Welfare Services,6519178,2022-07-01
+2022,7,Jeju,Finance and Insurance,1057249,2022-07-01
+2022,7,Jeju,,59419711,2022-07-01
+2022,7,Jeju,,15581138,2022-07-01
+2022,7,Jeju,Accommodation and Food Services,34988095,2022-07-01
+2022,7,Jeju,,8184274,2022-07-01
+2022,7,Jeju,Transportation,7752451,2022-07-01
+2022,7,Jeju,"Professional, Scientific, and Technical Services",1080099,2022-07-01
+2022,7,Jeju,Manufacturing,21845146,2022-07-01
+2022,7,Jeju,,5927168,2022-07-01
+2022,7,Jeju,,9779065,2022-07-01
+2022,7,Jeju,"Public Administration, Defense, and Social Security",4830844,2022-07-01
+2022,7,Jeju,,347635,2022-07-01
+2022,7,Jeju,Construction,744415,2022-07-01
+2022,7,Jeju,,5212772,2022-07-01
+2022,7,Jeju,,721,2022-07-01
+2022,8,Jeju,Wholesale and Retail Trade,22414440,2022-08-01
+2022,8,Jeju,"Agriculture, Forestry, and Fishing",46967421,2022-08-01
+2022,8,Jeju,Finance and Insurance,1141543,2022-08-01
+2022,8,Jeju,"Public Administration, Defense, and Social Security",5254539,2022-08-01
+2022,8,Jeju,Education Services,7142311,2022-08-01
+2022,8,Jeju,Mining,340488,2022-08-01
+2022,8,Jeju,Health and Social Welfare Services,7029080,2022-08-01
+2022,8,Jeju,International and Foreign Organizations,11406,2022-08-01
+2022,8,Jeju,,65942342,2022-08-01
+2022,8,Jeju,Transportation,8244440,2022-08-01
+2022,8,Jeju,Accommodation and Food Services,39583469,2022-08-01
+2022,8,Jeju,,9056330,2022-08-01
+2022,8,Jeju,,15786866,2022-08-01
+2022,8,Jeju,"Professional, Scientific, and Technical Services",1201153,2022-08-01
+2022,8,Jeju,Manufacturing,24242194,2022-08-01
+2022,8,Jeju,,6182794,2022-08-01
+2022,8,Jeju,,10236941,2022-08-01
+2022,8,Jeju,Construction,952210,2022-08-01
+2022,8,Jeju,,388144,2022-08-01
+2022,8,Jeju,,5381457,2022-08-01
+2022,8,Jeju,,952,2022-08-01
+2022,9,Jeju,Health and Social Welfare Services,5791893,2022-09-01
+2022,9,Jeju,Mining,281679,2022-09-01
+2022,9,Jeju,Education Services,7460927,2022-09-01
+2022,9,Jeju,International and Foreign Organizations,11133,2022-09-01
+2022,9,Jeju,Finance and Insurance,978121,2022-09-01
+2022,9,Jeju,"Agriculture, Forestry, and Fishing",43808999,2022-09-01
+2022,9,Jeju,Wholesale and Retail Trade,19949635,2022-09-01
+2022,9,Jeju,,56434821,2022-09-01
+2022,9,Jeju,"Public Administration, Defense, and Social Security",4688124,2022-09-01
+2022,9,Jeju,Accommodation and Food Services,32319056,2022-09-01
+2022,9,Jeju,,7554278,2022-09-01
+2022,9,Jeju,Transportation,7187295,2022-09-01
+2022,9,Jeju,,16052159,2022-09-01
+2022,9,Jeju,"Professional, Scientific, and Technical Services",1027488,2022-09-01
+2022,9,Jeju,Manufacturing,20299918,2022-09-01
+2022,9,Jeju,,5886754,2022-09-01
+2022,9,Jeju,,9332115,2022-09-01
+2022,9,Jeju,,300649,2022-09-01
+2022,9,Jeju,Construction,834041,2022-09-01
+2022,9,Jeju,,5154742,2022-09-01
+2022,9,Jeju,,662,2022-09-01
+2022,10,Jeju,Health and Social Welfare Services,4671814,2022-10-01
+2022,10,Jeju,Wholesale and Retail Trade,16426078,2022-10-01
+2022,10,Jeju,"Agriculture, Forestry, and Fishing",39330220,2022-10-01
+2022,10,Jeju,Mining,303606,2022-10-01
+2022,10,Jeju,Education Services,6131042,2022-10-01
+2022,10,Jeju,,45376684,2022-10-01
+2022,10,Jeju,International and Foreign Organizations,7153,2022-10-01
+2022,10,Jeju,,259661,2022-10-01
+2022,10,Jeju,,15791888,2022-10-01
+2022,10,Jeju,,7341280,2022-10-01
+2022,10,Jeju,Transportation,6078999,2022-10-01
+2022,10,Jeju,"Public Administration, Defense, and Social Security",3902253,2022-10-01
+2022,10,Jeju,"Professional, Scientific, and Technical Services",916419,2022-10-01
+2022,10,Jeju,Manufacturing,19885770,2022-10-01
+2022,10,Jeju,,5570682,2022-10-01
+2022,10,Jeju,,9537365,2022-10-01
+2022,10,Jeju,,4862778,2022-10-01
+2022,10,Jeju,Accommodation and Food Services,26342997,2022-10-01
+2022,10,Jeju,Construction,667457,2022-10-01
+2022,10,Jeju,Finance and Insurance,787850,2022-10-01
+2022,10,Jeju,,462,2022-10-01
+2022,11,Jeju,Wholesale and Retail Trade,14902112,2022-11-01
+2022,11,Jeju,"Agriculture, Forestry, and Fishing",40501682,2022-11-01
+2022,11,Jeju,Finance and Insurance,746953,2022-11-01
+2022,11,Jeju,"Public Administration, Defense, and Social Security",3857336,2022-11-01
+2022,11,Jeju,Education Services,5918415,2022-11-01
+2022,11,Jeju,Mining,372629,2022-11-01
+2022,11,Jeju,Health and Social Welfare Services,4865173,2022-11-01
+2022,11,Jeju,International and Foreign Organizations,10200,2022-11-01
+2022,11,Jeju,,42700156,2022-11-01
+2022,11,Jeju,Transportation,5760485,2022-11-01
+2022,11,Jeju,Accommodation and Food Services,25469890,2022-11-01
+2022,11,Jeju,,6725257,2022-11-01
+2022,11,Jeju,,17142350,2022-11-01
+2022,11,Jeju,"Professional, Scientific, and Technical Services",917382,2022-11-01
+2022,11,Jeju,Manufacturing,19827616,2022-11-01
+2022,11,Jeju,,5541126,2022-11-01
+2022,11,Jeju,,9417101,2022-11-01
+2022,11,Jeju,Construction,736139,2022-11-01
+2022,11,Jeju,,260705,2022-11-01
+2022,11,Jeju,,5224847,2022-11-01
+2022,11,Jeju,,510,2022-11-01
+2022,12,Jeju,Wholesale and Retail Trade,14945755,2022-12-01
+2022,12,Jeju,"Agriculture, Forestry, and Fishing",40077463,2022-12-01
+2022,12,Jeju,Finance and Insurance,833717,2022-12-01
+2022,12,Jeju,"Public Administration, Defense, and Social Security",4498163,2022-12-01
+2022,12,Jeju,Education Services,8077817,2022-12-01
+2022,12,Jeju,Mining,337217,2022-12-01
+2022,12,Jeju,Health and Social Welfare Services,6021645,2022-12-01
+2022,12,Jeju,International and Foreign Organizations,15672,2022-12-01
+2022,12,Jeju,,46375905,2022-12-01
+2022,12,Jeju,Transportation,6035576,2022-12-01
+2022,12,Jeju,Accommodation and Food Services,28311558,2022-12-01
+2022,12,Jeju,,7615187,2022-12-01
+2022,12,Jeju,,16703257,2022-12-01
+2022,12,Jeju,"Professional, Scientific, and Technical Services",1031743,2022-12-01
+2022,12,Jeju,Manufacturing,19506225,2022-12-01
+2022,12,Jeju,,5562442,2022-12-01
+2022,12,Jeju,Construction,844432,2022-12-01
+2022,12,Jeju,,5912270,2022-12-01
+2022,12,Jeju,,367392,2022-12-01
+2022,12,Jeju,,9315658,2022-12-01
+2022,12,Jeju,,545,2022-12-01
+2023,1,Jeju,Health and Social Welfare Services,7037600,2023-01-01
+2023,1,Jeju,Mining,364490,2023-01-01
+2023,1,Jeju,Education Services,8337365,2023-01-01
+2023,1,Jeju,International and Foreign Organizations,21498,2023-01-01
+2023,1,Jeju,Finance and Insurance,1026485,2023-01-01
+2023,1,Jeju,"Agriculture, Forestry, and Fishing",44293341,2023-01-01
+2023,1,Jeju,Wholesale and Retail Trade,16129724,2023-01-01
+2023,1,Jeju,,53361989,2023-01-01
+2023,1,Jeju,"Public Administration, Defense, and Social Security",5326267,2023-01-01
+2023,1,Jeju,Accommodation and Food Services,32715790,2023-01-01
+2023,1,Jeju,,7945021,2023-01-01
+2023,1,Jeju,Transportation,6303384,2023-01-01
+2023,1,Jeju,,17478503,2023-01-01
+2023,1,Jeju,"Professional, Scientific, and Technical Services",1089884,2023-01-01
+2023,1,Jeju,Manufacturing,19408381,2023-01-01
+2023,1,Jeju,,5744172,2023-01-01
+2023,1,Jeju,,9731199,2023-01-01
+2023,1,Jeju,,400705,2023-01-01
+2023,1,Jeju,Construction,1087927,2023-01-01
+2023,1,Jeju,,7008690,2023-01-01
+2023,1,Jeju,,597,2023-01-01
+2023,2,Jeju,,51448542,2023-02-01
+2023,2,Jeju,Mining,313153,2023-02-01
+2023,2,Jeju,Education Services,6311537,2023-02-01
+2023,2,Jeju,Finance and Insurance,1007544,2023-02-01
+2023,2,Jeju,"Agriculture, Forestry, and Fishing",44990078,2023-02-01
+2023,2,Jeju,Wholesale and Retail Trade,15576063,2023-02-01
+2023,2,Jeju,Health and Social Welfare Services,6759329,2023-02-01
+2023,2,Jeju,,369209,2023-02-01
+2023,2,Jeju,"Professional, Scientific, and Technical Services",1052480,2023-02-01
+2023,2,Jeju,,7496283,2023-02-01
+2023,2,Jeju,Transportation,5722329,2023-02-01
+2023,2,Jeju,,17359138,2023-02-01
+2023,2,Jeju,"Public Administration, Defense, and Social Security",5291563,2023-02-01
+2023,2,Jeju,Manufacturing,18866108,2023-02-01
+2023,2,Jeju,,5594841,2023-02-01
+2023,2,Jeju,,9116973,2023-02-01
+2023,2,Jeju,,6940474,2023-02-01
+2023,2,Jeju,Accommodation and Food Services,31871076,2023-02-01
+2023,2,Jeju,Construction,1087436,2023-02-01
+2023,2,Jeju,International and Foreign Organizations,22638,2023-02-01
+2023,2,Jeju,,610,2023-02-01
+2023,3,Jeju,Mining,353477,2023-03-01
+2023,3,Jeju,Health and Social Welfare Services,5831128,2023-03-01
+2023,3,Jeju,Education Services,6312694,2023-03-01
+2023,3,Jeju,International and Foreign Organizations,17238,2023-03-01
+2023,3,Jeju,,5784479,2023-03-01
+2023,3,Jeju,"Agriculture, Forestry, and Fishing",39983114,2023-03-01
+2023,3,Jeju,Wholesale and Retail Trade,13760107,2023-03-01
+2023,3,Jeju,,43546484,2023-03-01
+2023,3,Jeju,,16324064,2023-03-01
+2023,3,Jeju,Accommodation and Food Services,26714123,2023-03-01
+2023,3,Jeju,,6797252,2023-03-01
+2023,3,Jeju,Transportation,5329891,2023-03-01
+2023,3,Jeju,"Professional, Scientific, and Technical Services",949167,2023-03-01
+2023,3,Jeju,Manufacturing,20130002,2023-03-01
+2023,3,Jeju,,5265339,2023-03-01
+2023,3,Jeju,,8964240,2023-03-01
+2023,3,Jeju,"Public Administration, Defense, and Social Security",4386351,2023-03-01
+2023,3,Jeju,,322132,2023-03-01
+2023,3,Jeju,Construction,938200,2023-03-01
+2023,3,Jeju,Finance and Insurance,819996,2023-03-01
+2023,3,Jeju,,506,2023-03-01
+2023,4,Jeju,,5203692,2023-04-01
+2023,4,Jeju,,14587157,2023-04-01
+2023,4,Jeju,,41732157,2023-04-01
+2023,4,Jeju,Mining,375609,2023-04-01
+2023,4,Jeju,,6244055,2023-04-01
+2023,4,Jeju,Real Estate,42687460,2023-04-01
+2023,4,Jeju,,13708,2023-04-01
+2023,4,Jeju,,449176,2023-04-01
+2023,4,Jeju,,5483779,2023-04-01
+2023,4,Jeju,,26329571,2023-04-01
+2023,4,Jeju,,6360205,2023-04-01
+2023,4,Jeju,,4044222,2023-04-01
+2023,4,Jeju,,7167298,2023-04-01
+2023,4,Jeju,,888151,2023-04-01
+2023,4,Jeju,,5583619,2023-04-01
+2023,4,Jeju,Manufacturing,19201103,2023-04-01
+2023,4,Jeju,"Associations and Organizations, Repair, and Other Personal Services",5623053,2023-04-01
+2023,4,Jeju,,19539934,2023-04-01
+2023,4,Jeju,Construction,859095,2023-04-01
+2023,4,Jeju,,776054,2023-04-01
+2023,4,Jeju,,536,2023-04-01
+2023,5,Jeju,Wholesale and Retail Trade,14607260,2023-05-01
+2023,5,Jeju,"Agriculture, Forestry, and Fishing",38694788,2023-05-01
+2023,5,Jeju,Finance and Insurance,714625,2023-05-01
+2023,5,Jeju,"Public Administration, Defense, and Social Security",3697781,2023-05-01
+2023,5,Jeju,Education Services,5538132,2023-05-01
+2023,5,Jeju,Mining,277762,2023-05-01
+2023,5,Jeju,Health and Social Welfare Services,4840786,2023-05-01
+2023,5,Jeju,International and Foreign Organizations,7811,2023-05-01
+2023,5,Jeju,,41451948,2023-05-01
+2023,5,Jeju,Transportation,5648572,2023-05-01
+2023,5,Jeju,Accommodation and Food Services,25717132,2023-05-01
+2023,5,Jeju,,6420718,2023-05-01
+2023,5,Jeju,,17293383,2023-05-01
+2023,5,Jeju,"Professional, Scientific, and Technical Services",850622,2023-05-01
+2023,5,Jeju,Manufacturing,18945460,2023-05-01
+2023,5,Jeju,,5593043,2023-05-01
+2023,5,Jeju,,9621221,2023-05-01
+2023,5,Jeju,Construction,815856,2023-05-01
+2023,5,Jeju,,261427,2023-05-01
+2023,5,Jeju,,5037695,2023-05-01
+2023,5,Jeju,,512,2023-05-01
+2023,6,Jeju,Health and Social Welfare Services,5198179,2023-06-01
+2023,6,Jeju,Wholesale and Retail Trade,16372876,2023-06-01
+2023,6,Jeju,"Agriculture, Forestry, and Fishing",39408007,2023-06-01
+2023,6,Jeju,Mining,275051,2023-06-01
+2023,6,Jeju,Education Services,6173674,2023-06-01
+2023,6,Jeju,,45674043,2023-06-01
+2023,6,Jeju,International and Foreign Organizations,7983,2023-06-01
+2023,6,Jeju,,294705,2023-06-01
+2023,6,Jeju,,17131552,2023-06-01
+2023,6,Jeju,,6758774,2023-06-01
+2023,6,Jeju,Transportation,6805437,2023-06-01
+2023,6,Jeju,"Public Administration, Defense, and Social Security",4047278,2023-06-01
+2023,6,Jeju,"Professional, Scientific, and Technical Services",899462,2023-06-01
+2023,6,Jeju,Manufacturing,20504612,2023-06-01
+2023,6,Jeju,,5902394,2023-06-01
+2023,6,Jeju,,9694750,2023-06-01
+2023,6,Jeju,,4950481,2023-06-01
+2023,6,Jeju,Accommodation and Food Services,28429127,2023-06-01
+2023,6,Jeju,,480,2023-06-01
+2023,6,Jeju,Finance and Insurance,814817,2023-06-01
+2023,6,Jeju,Construction,865448,2023-06-01
+2023,7,Jeju,Health and Social Welfare Services,6420811,2023-07-01
+2023,7,Jeju,"Public Administration, Defense, and Social Security",4786696,2023-07-01
+2023,7,Jeju,Mining,293777,2023-07-01
+2023,7,Jeju,Education Services,7989643,2023-07-01
+2023,7,Jeju,International and Foreign Organizations,10004,2023-07-01
+2023,7,Jeju,Finance and Insurance,969306,2023-07-01
+2023,7,Jeju,"Agriculture, Forestry, and Fishing",40354179,2023-07-01
+2023,7,Jeju,Wholesale and Retail Trade,18752711,2023-07-01
+2023,7,Jeju,,53564675,2023-07-01
+2023,7,Jeju,Construction,1009771,2023-07-01
+2023,7,Jeju,Accommodation and Food Services,35371032,2023-07-01
+2023,7,Jeju,,7654018,2023-07-01
+2023,7,Jeju,Transportation,7900100,2023-07-01
+2023,7,Jeju,,18455682,2023-07-01
+2023,7,Jeju,"Professional, Scientific, and Technical Services",1052182,2023-07-01
+2023,7,Jeju,Manufacturing,21641481,2023-07-01
+2023,7,Jeju,,6172903,2023-07-01
+2023,7,Jeju,,10113731,2023-07-01
+2023,7,Jeju,,364792,2023-07-01
+2023,7,Jeju,,5163543,2023-07-01
+2023,7,Jeju,,661,2023-07-01
+2023,8,Jeju,Wholesale and Retail Trade,21402007,2023-08-01
+2023,8,Jeju,"Agriculture, Forestry, and Fishing",45673549,2023-08-01
+2023,8,Jeju,Finance and Insurance,1113589,2023-08-01
+2023,8,Jeju,"Public Administration, Defense, and Social Security",5410078,2023-08-01
+2023,8,Jeju,Education Services,7222184,2023-08-01
+2023,8,Jeju,Mining,267211,2023-08-01
+2023,8,Jeju,Health and Social Welfare Services,7085231,2023-08-01
+2023,8,Jeju,International and Foreign Organizations,12405,2023-08-01
+2023,8,Jeju,,63026194,2023-08-01
+2023,8,Jeju,Transportation,8599471,2023-08-01
+2023,8,Jeju,Accommodation and Food Services,42209554,2023-08-01
+2023,8,Jeju,,9026856,2023-08-01
+2023,8,Jeju,,18695416,2023-08-01
+2023,8,Jeju,"Professional, Scientific, and Technical Services",1193528,2023-08-01
+2023,8,Jeju,Manufacturing,22196960,2023-08-01
+2023,8,Jeju,,6505155,2023-08-01
+2023,8,Jeju,Construction,1258021,2023-08-01
+2023,8,Jeju,,5460034,2023-08-01
+2023,8,Jeju,,408218,2023-08-01
+2023,8,Jeju,,9889678,2023-08-01
+2023,8,Jeju,,652,2023-08-01
+2023,9,Jeju,Health and Social Welfare Services,6371067,2023-09-01
+2023,9,Jeju,Mining,280551,2023-09-01
+2023,9,Jeju,Education Services,8478847,2023-09-01
+2023,9,Jeju,International and Foreign Organizations,11887,2023-09-01
+2023,9,Jeju,Finance and Insurance,1063190,2023-09-01
+2023,9,Jeju,"Agriculture, Forestry, and Fishing",45257171,2023-09-01
+2023,9,Jeju,Wholesale and Retail Trade,20273091,2023-09-01
+2023,9,Jeju,,5546525,2023-09-01
+2023,9,Jeju,"Public Administration, Defense, and Social Security",5149567,2023-09-01
+2023,9,Jeju,Accommodation and Food Services,37684347,2023-09-01
+2023,9,Jeju,,8171598,2023-09-01
+2023,9,Jeju,Transportation,8055459,2023-09-01
+2023,9,Jeju,,18483369,2023-09-01
+2023,9,Jeju,"Professional, Scientific, and Technical Services",1131039,2023-09-01
+2023,9,Jeju,Manufacturing,20901080,2023-09-01
+2023,9,Jeju,,6318104,2023-09-01
+2023,9,Jeju,,9782520,2023-09-01
+2023,9,Jeju,,358928,2023-09-01
+2023,9,Jeju,Construction,1208785,2023-09-01
+2023,9,Jeju,,59252738,2023-09-01
+2023,9,Jeju,,870,2023-09-01
+2023,10,Jeju,,4730019,2023-10-01
+2023,10,Jeju,,16540614,2023-10-01
+2023,10,Jeju,,40258427,2023-10-01
+2023,10,Jeju,Mining,250488,2023-10-01
+2023,10,Jeju,,8907,2023-10-01
+2023,10,Jeju,,6308629,2023-10-01
+2023,10,Jeju,Real Estate,46621095,2023-10-01
+2023,10,Jeju,,812092,2023-10-01
+2023,10,Jeju,,448531,2023-10-01
+2023,10,Jeju,,6444604,2023-10-01
+2023,10,Jeju,,28369682,2023-10-01
+2023,10,Jeju,,7376916,2023-10-01
+2023,10,Jeju,,7667739,2023-10-01
+2023,10,Jeju,,947213,2023-10-01
+2023,10,Jeju,,5854081,2023-10-01
+2023,10,Jeju,Manufacturing,18744314,2023-10-01
+2023,10,Jeju,"Associations and Organizations, Repair, and Other Personal Services",4851672,2023-10-01
+2023,10,Jeju,,4089081,2023-10-01
+2023,10,Jeju,,18831700,2023-10-01
+2023,10,Jeju,Construction,868617,2023-10-01
+2023,10,Jeju,,523,2023-10-01
+2023,11,Jeju,Real Estate,43355053,2023-11-01
+2023,11,Jeju,Mining,267808,2023-11-01
+2023,11,Jeju,Education Services,6541188,2023-11-01
+2023,11,Jeju,International and Foreign Organizations,10214,2023-11-01
+2023,11,Jeju,Finance and Insurance,787108,2023-11-01
+2023,11,Jeju,"Agriculture, Forestry, and Fishing",39857784,2023-11-01
+2023,11,Jeju,Wholesale and Retail Trade,15199152,2023-11-01
+2023,11,Jeju,Health and Social Welfare Services,4807986,2023-11-01
+2023,11,Jeju,,461792,2023-11-01
+2023,11,Jeju,"Associations and Organizations, Repair, and Other Personal Services",5213430,2023-11-01
+2023,11,Jeju,Accommodation and Food Services,26501829,2023-11-01
+2023,11,Jeju,,6783801,2023-11-01
+2023,11,Jeju,,6245140,2023-11-01
+2023,11,Jeju,,8073895,2023-11-01
+2023,11,Jeju,"Professional, Scientific, and Technical Services",963144,2023-11-01
+2023,11,Jeju,,5823398,2023-11-01
+2023,11,Jeju,Manufacturing,18987287,2023-11-01
+2023,11,Jeju,,3977412,2023-11-01
+2023,11,Jeju,"Water, Sewerage, Waste Management, and Remediation Activities",18580071,2023-11-01
+2023,11,Jeju,Construction,926111,2023-11-01
+2023,11,Jeju,,554,2023-11-01
+2023,12,Jeju,,6037870,2023-12-01
+2023,12,Jeju,,14817269,2023-12-01
+2023,12,Jeju,,8170358,2023-12-01
+2023,12,Jeju,,829518,2023-12-01
+2023,12,Jeju,,18730,2023-12-01
+2023,12,Jeju,Real Estate,45937810,2023-12-01
+2023,12,Jeju,,39496729,2023-12-01
+2023,12,Jeju,,537001,2023-12-01
+2023,12,Jeju,,9151974,2023-12-01
+2023,12,Jeju,,28581497,2023-12-01
+2023,12,Jeju,,7267428,2023-12-01
+2023,12,Jeju,,6327011,2023-12-01
+2023,12,Jeju,,1037821,2023-12-01
+2023,12,Jeju,,5714291,2023-12-01
+2023,12,Jeju,Manufacturing,19447658,2023-12-01
+2023,12,Jeju,"Associations and Organizations, Repair, and Other Personal Services",5952515,2023-12-01
+2023,12,Jeju,Mining,257519,2023-12-01
+2023,12,Jeju,,17721806,2023-12-01
+2023,12,Jeju,,4604127,2023-12-01
+2023,12,Jeju,Construction,1012456,2023-12-01
+2023,12,Jeju,,460,2023-12-01
+2024,1,Jeju,Real Estate,51216545,2024-01-01
+2024,1,Jeju,Mining,214372,2024-01-01
+2024,1,Jeju,,8374203,2024-01-01
+2024,1,Jeju,,22033,2024-01-01
+2024,1,Jeju,,961033,2024-01-01
+2024,1,Jeju,,43626774,2024-01-01
+2024,1,Jeju,,15500730,2024-01-01
+2024,1,Jeju,,6692961,2024-01-01
+2024,1,Jeju,,609309,2024-01-01
+2024,1,Jeju,,5270646,2024-01-01
+2024,1,Jeju,,32440454,2024-01-01
+2024,1,Jeju,,7913501,2024-01-01
+2024,1,Jeju,,6488376,2024-01-01
+2024,1,Jeju,,9473362,2024-01-01
+2024,1,Jeju,,1083398,2024-01-01
+2024,1,Jeju,,5895712,2024-01-01
+2024,1,Jeju,Manufacturing,20625084,2024-01-01
+2024,1,Jeju,"Associations and Organizations, Repair, and Other Personal Services",6686292,2024-01-01
+2024,1,Jeju,,18936314,2024-01-01
+2024,1,Jeju,Construction,992915,2024-01-01
+2024,1,Jeju,,467,2024-01-01
+2024,2,Jeju,Real Estate,50807748,2024-02-01
+2024,2,Jeju,Mining,237632,2024-02-01
+2024,2,Jeju,,6716315,2024-02-01
+2024,2,Jeju,,21751,2024-02-01
+2024,2,Jeju,,969361,2024-02-01
+2024,2,Jeju,,44389178,2024-02-01
+2024,2,Jeju,,15223387,2024-02-01
+2024,2,Jeju,,6501429,2024-02-01
+2024,2,Jeju,,585757,2024-02-01
+2024,2,Jeju,"Associations and Organizations, Repair, and Other Personal Services",6724073,2024-02-01
+2024,2,Jeju,,31417324,2024-02-01
+2024,2,Jeju,,7424961,2024-02-01
+2024,2,Jeju,,6060027,2024-02-01
+2024,2,Jeju,,9646854,2024-02-01
+2024,2,Jeju,,1042768,2024-02-01
+2024,2,Jeju,,5739659,2024-02-01
+2024,2,Jeju,Manufacturing,17248132,2024-02-01
+2024,2,Jeju,,5279275,2024-02-01
+2024,2,Jeju,,18324729,2024-02-01
+2024,2,Jeju,Construction,968955,2024-02-01
+2024,2,Jeju,,556,2024-02-01
+2024,3,Jeju,,5985439,2024-03-01
+2024,3,Jeju,,14169421,2024-03-01
+2024,3,Jeju,,7256367,2024-03-01
+2024,3,Jeju,,838581,2024-03-01
+2024,3,Jeju,,18576,2024-03-01
+2024,3,Jeju,Real Estate,45772007,2024-03-01
+2024,3,Jeju,,40999121,2024-03-01
+2024,3,Jeju,,532931,2024-03-01
+2024,3,Jeju,,9111057,2024-03-01
+2024,3,Jeju,,28652839,2024-03-01
+2024,3,Jeju,,7309055,2024-03-01
+2024,3,Jeju,,5744733,2024-03-01
+2024,3,Jeju,,1001567,2024-03-01
+2024,3,Jeju,,5480629,2024-03-01
+2024,3,Jeju,Manufacturing,18828636,2024-03-01
+2024,3,Jeju,"Associations and Organizations, Repair, and Other Personal Services",6033439,2024-03-01
+2024,3,Jeju,Mining,252913,2024-03-01
+2024,3,Jeju,,17345724,2024-03-01
+2024,3,Jeju,,4702342,2024-03-01
+2024,3,Jeju,Construction,831534,2024-03-01
+2024,3,Jeju,,362,2024-03-01
+2024,4,Jeju,,5364874,2024-04-01
+2024,4,Jeju,,14698990,2024-04-01
+2024,4,Jeju,,41608948,2024-04-01
+2024,4,Jeju,Mining,288891,2024-04-01
+2024,4,Jeju,,13231,2024-04-01
+2024,4,Jeju,,6876836,2024-04-01
+2024,4,Jeju,Real Estate,43691066,2024-04-01
+2024,4,Jeju,,777952,2024-04-01
+2024,4,Jeju,,453268,2024-04-01
+2024,4,Jeju,,5940889,2024-04-01
+2024,4,Jeju,,27415603,2024-04-01
+2024,4,Jeju,,6282992,2024-04-01
+2024,4,Jeju,,9357133,2024-04-01
+2024,4,Jeju,,933921,2024-04-01
+2024,4,Jeju,,5611414,2024-04-01
+2024,4,Jeju,Manufacturing,19109810,2024-04-01
+2024,4,Jeju,"Associations and Organizations, Repair, and Other Personal Services",5638662,2024-04-01
+2024,4,Jeju,,4280202,2024-04-01
+2024,4,Jeju,,17860460,2024-04-01
+2024,4,Jeju,,389,2024-04-01
+2024,4,Jeju,Construction,772689,2024-04-01
+2024,5,Jeju,,4713540,2024-05-01
+2024,5,Jeju,,14688334,2024-05-01
+2024,5,Jeju,,38678070,2024-05-01
+2024,5,Jeju,Mining,293818,2024-05-01
+2024,5,Jeju,,8682,2024-05-01
+2024,5,Jeju,,5770920,2024-05-01
+2024,5,Jeju,Real Estate,41593344,2024-05-01
+2024,5,Jeju,,695766,2024-05-01
+2024,5,Jeju,"Associations and Organizations, Repair, and Other Personal Services",4991439,2024-05-01
+2024,5,Jeju,,3850819,2024-05-01
+2024,5,Jeju,,17974479,2024-05-01
+2024,5,Jeju,,26455967,2024-05-01
+2024,5,Jeju,,6694386,2024-05-01
+2024,5,Jeju,,6064874,2024-05-01
+2024,5,Jeju,,9464066,2024-05-01
+2024,5,Jeju,,879496,2024-05-01
+2024,5,Jeju,,5583953,2024-05-01
+2024,5,Jeju,Manufacturing,19002981,2024-05-01
+2024,5,Jeju,,415619,2024-05-01
+2024,5,Jeju,Construction,720889,2024-05-01
+2024,5,Jeju,,409,2024-05-01
+2024,6,Jeju,Real Estate,45469567,2024-06-01
+2024,6,Jeju,Mining,299075,2024-06-01
+2024,6,Jeju,,6265357,2024-06-01
+2024,6,Jeju,,8265,2024-06-01
+2024,6,Jeju,,811384,2024-06-01
+2024,6,Jeju,,40580921,2024-06-01
+2024,6,Jeju,,16335291,2024-06-01
+2024,6,Jeju,,5119952,2024-06-01
+2024,6,Jeju,,451571,2024-06-01
+2024,6,Jeju,"Associations and Organizations, Repair, and Other Personal Services",4960432,2024-06-01
+2024,6,Jeju,,29499424,2024-06-01
+2024,6,Jeju,,6997757,2024-06-01
+2024,6,Jeju,,6973785,2024-06-01
+2024,6,Jeju,,10147146,2024-06-01
+2024,6,Jeju,,975253,2024-06-01
+2024,6,Jeju,,5885695,2024-06-01
+2024,6,Jeju,Manufacturing,20058783,2024-06-01
+2024,6,Jeju,,4030435,2024-06-01
+2024,6,Jeju,,18070336,2024-06-01
+2024,6,Jeju,Construction,742262,2024-06-01
+2024,6,Jeju,,375,2024-06-01
+2024,7,Jeju,,6556240,2024-07-01
+2024,7,Jeju,,18929356,2024-07-01
+2024,7,Jeju,,8836614,2024-07-01
+2024,7,Jeju,,967975,2024-07-01
+2024,7,Jeju,,9854,2024-07-01
+2024,7,Jeju,Real Estate,54800881,2024-07-01
+2024,7,Jeju,,41126817,2024-07-01
+2024,7,Jeju,,583584,2024-07-01
+2024,7,Jeju,,10761631,2024-07-01
+2024,7,Jeju,,37533355,2024-07-01
+2024,7,Jeju,,8079461,2024-07-01
+2024,7,Jeju,,8376289,2024-07-01
+2024,7,Jeju,,1173240,2024-07-01
+2024,7,Jeju,,6220262,2024-07-01
+2024,7,Jeju,Manufacturing,21840017,2024-07-01
+2024,7,Jeju,"Associations and Organizations, Repair, and Other Personal Services",5328056,2024-07-01
+2024,7,Jeju,Mining,251197,2024-07-01
+2024,7,Jeju,,18459882,2024-07-01
+2024,7,Jeju,,4961514,2024-07-01
+2024,7,Jeju,Construction,858896,2024-07-01
+2024,7,Jeju,,533,2024-07-01
+2024,8,Jeju,,7542172,2024-08-01
+2024,8,Jeju,,22630342,2024-08-01
+2024,8,Jeju,,48151761,2024-08-01
+2024,8,Jeju,Mining,225937,2024-08-01
+2024,8,Jeju,,12914,2024-08-01
+2024,8,Jeju,,8124044,2024-08-01
+2024,8,Jeju,Real Estate,67803777,2024-08-01
+2024,8,Jeju,,1198858,2024-08-01
+2024,8,Jeju,,731021,2024-08-01
+2024,8,Jeju,,9265079,2024-08-01
+2024,8,Jeju,,46544081,2024-08-01
+2024,8,Jeju,,9731291,2024-08-01
+2024,8,Jeju,,11351911,2024-08-01
+2024,8,Jeju,,1309518,2024-08-01
+2024,8,Jeju,,6619573,2024-08-01
+2024,8,Jeju,Manufacturing,23370281,2024-08-01
+2024,8,Jeju,"Associations and Organizations, Repair, and Other Personal Services",5908826,2024-08-01
+2024,8,Jeju,,5633110,2024-08-01
+2024,8,Jeju,,18821036,2024-08-01
+2024,8,Jeju,,808,2024-08-01
+2024,8,Jeju,Construction,1074337,2024-08-01
+2024,9,Jeju,,6877699,2024-09-01
+2024,9,Jeju,,21534995,2024-09-01
+2024,9,Jeju,,47415049,2024-09-01
+2024,9,Jeju,Mining,273432,2024-09-01
+2024,9,Jeju,,12792,2024-09-01
+2024,9,Jeju,,9524445,2024-09-01
+2024,9,Jeju,"Associations and Organizations, Repair, and Other Personal Services",5695206,2024-09-01
+2024,9,Jeju,,1120339,2024-09-01
+2024,9,Jeju,Real Estate,63785414,2024-09-01
+2024,9,Jeju,,5316758,2024-09-01
+2024,9,Jeju,,18327743,2024-09-01
+2024,9,Jeju,,42854893,2024-09-01
+2024,9,Jeju,,8748603,2024-09-01
+2024,9,Jeju,,8473834,2024-09-01
+2024,9,Jeju,,11235902,2024-09-01
+2024,9,Jeju,,1229636,2024-09-01
+2024,9,Jeju,,6424532,2024-09-01
+2024,9,Jeju,Manufacturing,21488557,2024-09-01
+2024,9,Jeju,,668768,2024-09-01
+2024,9,Jeju,Construction,1003991,2024-09-01
+2024,9,Jeju,,870,2024-09-01
+2024,10,Jeju,,5193256,2024-10-01
+2024,10,Jeju,,17265995,2024-10-01
+2024,10,Jeju,,7266194,2024-10-01
+2024,10,Jeju,,849574,2024-10-01
+2024,10,Jeju,,9055,2024-10-01
+2024,10,Jeju,Real Estate,49453768,2024-10-01
+2024,10,Jeju,,40295177,2024-10-01
+2024,10,Jeju,,520927,2024-10-01
+2024,10,Jeju,,10485795,2024-10-01
+2024,10,Jeju,,31719980,2024-10-01
+2024,10,Jeju,,7319281,2024-10-01
+2024,10,Jeju,,7284868,2024-10-01
+2024,10,Jeju,,1044185,2024-10-01
+2024,10,Jeju,,5907230,2024-10-01
+2024,10,Jeju,Manufacturing,20904772,2024-10-01
+2024,10,Jeju,"Associations and Organizations, Repair, and Other Personal Services",4981268,2024-10-01
+2024,10,Jeju,Mining,203523,2024-10-01
+2024,10,Jeju,,17412091,2024-10-01
+2024,10,Jeju,,4389929,2024-10-01
+2024,10,Jeju,Construction,750345,2024-10-01
+2024,10,Jeju,,543,2024-10-01
+2024,11,Jeju,"Associations and Organizations, Repair, and Other Personal Services",5116274,2024-11-01
+2024,11,Jeju,Mining,169194,2024-11-01
+2024,11,Jeju,,6907084,2024-11-01
+2024,11,Jeju,,7599,2024-11-01
+2024,11,Jeju,,740968,2024-11-01
+2024,11,Jeju,,38001783,2024-11-01
+2024,11,Jeju,,15288531,2024-11-01
+2024,11,Jeju,,4739416,2024-11-01
+2024,11,Jeju,Real Estate,43618507,2024-11-01
+2024,11,Jeju,,4070609,2024-11-01
+2024,11,Jeju,,17777523,2024-11-01
+2024,11,Jeju,,26770595,2024-11-01
+2024,11,Jeju,,6730929,2024-11-01
+2024,11,Jeju,,6441127,2024-11-01
+2024,11,Jeju,,9782828,2024-11-01
+2024,11,Jeju,,959416,2024-11-01
+2024,11,Jeju,,5795104,2024-11-01
+2024,11,Jeju,Manufacturing,20544772,2024-11-01
+2024,11,Jeju,,488795,2024-11-01
+2024,11,Jeju,Construction,696584,2024-11-01
+2024,11,Jeju,,372,2024-11-01
+2024,12,Jeju,,38451201,2024-12-01
+2024,12,Jeju,,767824,2024-12-01
+2024,12,Jeju,,4681213,2024-12-01
+2024,12,Jeju,,8324738,2024-12-01
+2024,12,Jeju,Mining,157396,2024-12-01
+2024,12,Jeju,,14630259,2024-12-01
+2024,12,Jeju,,13824,2024-12-01
+2024,12,Jeju,,5884002,2024-12-01
+2024,12,Jeju,,5689392,2024-12-01
+2024,12,Jeju,,581056,2024-12-01
+2024,12,Jeju,,16883351,2024-12-01
+2024,12,Jeju,,28520125,2024-12-01
+2024,12,Jeju,,7733866,2024-12-01
+2024,12,Jeju,,6373165,2024-12-01
+2024,12,Jeju,,10423885,2024-12-01
+2024,12,Jeju,,1054164,2024-12-01
+2024,12,Jeju,Construction,827591,2024-12-01
+2024,12,Jeju,Real Estate,45858333,2024-12-01
+2024,12,Jeju,,457,2024-12-01
+2024,12,Jeju,Manufacturing,19953258,2024-12-01
+2024,12,Jeju,"Associations and Organizations, Repair, and Other Personal Services",5804391,2024-12-01
